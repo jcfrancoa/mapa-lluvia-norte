@@ -961,12 +961,52 @@
    "s": "rpp"
   },
   {
+   "r": "Chira",
+   "st": "Puente Simón Rodríguez (umbral rojo 1,250)",
+   "v": 1727.48,
+   "lvl": "red",
+   "w": "28 nov, 07:00, subiendo",
+   "s": "etPiura"
+  },
+  {
+   "r": "Chira",
+   "st": "La Ardilla",
+   "v": 616.12,
+   "lvl": "none",
+   "w": "28 nov, 07:00, bajo su umbral",
+   "s": "etPiura"
+  },
+  {
    "r": "Piura",
-   "st": "Sin dato en las fuentes revisadas",
+   "st": "Tambogrande",
+   "v": 555.43,
+   "lvl": "none",
+   "w": "28 nov, 07:00, sin alerta",
+   "s": "etPiura"
+  },
+  {
+   "r": "Piura",
+   "st": "Puente Eguiguren",
+   "v": 534.88,
+   "lvl": "none",
+   "w": "28 nov, 07:00, sin alerta",
+   "s": "etPiura"
+  },
+  {
+   "r": "Piura",
+   "st": "Puente Ñácara",
+   "v": 188.73,
+   "lvl": "none",
+   "w": "28 nov, 07:00, sin alerta",
+   "s": "etPiura"
+  },
+  {
+   "r": "Piura",
+   "st": "Sánchez Cerro (ciudad)",
    "v": null,
    "lvl": "none",
-   "w": "",
-   "s": ""
+   "w": "Sin dato hoy. Umbrales: amarillo 900, naranja 1,300, rojo 1,900",
+   "s": "walac"
   }
  ],
  "rainTable": [
@@ -1286,6 +1326,16 @@
    "n": "Perú21, febrero 2026 (Máncora y Los Órganos)",
    "u": "https://peru21.pe/peru/lluvias-y-huaicos-destruyen-emblematico-balneario-de-mancora/",
    "t": "Prensa, antecedente"
+  },
+  "etPiura": {
+   "n": "El Tiempo, 28 de noviembre (ríos Chira y Piura)",
+   "u": "https://eltiempo.pe/local/rio-chira-supera-su-umbral-de-peligro-y-entra-en-alerta-roja-mientras-el-piura-permanece-sin-alerta/",
+   "t": "Prensa, cita reporte SENAMHI de las 07:00"
+  },
+  "walac": {
+   "n": "Walac, umbrales del río Piura (Sánchez Cerro)",
+   "u": "https://walac.pe/rio-piura-establecen-umbrales-de-caudal-para-activar-alertas-y-restringir-el-transito/",
+   "t": "Prensa, cita mesa técnica"
   }
  }
 }
