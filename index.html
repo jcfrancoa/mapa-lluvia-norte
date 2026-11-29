@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mapa de la lluvia en el norte del Perú</title>
+<meta name="description" content="Qué se sabe, dónde y quién lo dice sobre las lluvias en Piura, Tumbes y Lambayeque. Prototipo, no es un aviso oficial.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Outfit:wght@500;700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="vendor/leaflet.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="wrap">
+<header>
+  <span class="tag">Prototipo · No es un aviso oficial</span>
+  <h1>Mapa de la lluvia en el norte del Perú</h1>
+  <p class="lead">Qué se sabe, en qué lugar, quién lo dice y qué falta saber. Un video muestra un punto, no una ciudad. Aquí cada lugar tiene sus propios reportes, y donde no hay reportes lo decimos.</p>
+  <div class="notice"><strong>Léelo así:</strong> la lluvia del 26 al 28 de noviembre es real y fuerte, y el riesgo es desigual entre zonas. Un lugar en gris significa <strong>sin información en las fuentes revisadas</strong>, no que esté a salvo. Para decisiones de seguridad manda lo que digan INDECI, el COER y SENAMHI.</div>
+  <p class="updated" id="updated"></p>
+</header>
+
+<div class="state" id="alerts" aria-label="Avisos vigentes"></div>
+
+<nav class="subnav" aria-label="Secciones">
+  <a href="#mapa">Mapa</a><a href="#tiempo">Línea de tiempo</a><a href="#rios">Ríos y lluvia</a><a href="#otras">Otras zonas</a><a href="#compartir">Compartir</a><a href="#reportar">Reportar</a><a href="#hacer">Qué hacer</a><a href="#fuentes">Fuentes</a>
+</nav>
+
+<section class="block" id="mapa">
+  <h2>¿Qué pasa en mi zona?</h2>
+  <div class="toolbar">
+    <div class="field">
+      <label for="q">Busca un lugar o urbanización</label>
+      <input id="q" list="places-list" placeholder="Ejemplo: Ignacio Merino, Sullana, Tumbes" autocomplete="off">
+      <datalist id="places-list"></datalist>
+    </div>
+    <div class="field">
+      <span class="lbl">Ir a</span>
+      <div class="chips" id="regions" role="group" aria-label="Ir a una región"></div>
+    </div>
+  </div>
+  <div class="chips" id="chips" role="group" aria-label="Filtrar por nivel de evidencia"></div>
+  <div class="main">
+    <div>
+      <div id="map" role="application" aria-label="Mapa de calles con lugares y su nivel de evidencia"></div>
+      <p class="mapcap">Cada ícono es un lugar con su nivel de evidencia. La ubicación de algunos distritos es aproximada, y se indica en su ficha. Si no ves el mapa de calles, revisa tu conexión.</p>
+    </div>
+    <aside class="panel card" id="panel" aria-live="polite"></aside>
+  </div>
+</section>
+
+<section class="block" id="tiempo">
+  <h2>Línea de tiempo</h2>
+  <p class="lead">Las horas son las del seguimiento en vivo de los medios, no necesariamente la hora exacta en que ocurrió cada hecho.</p>
+  <div class="chips" id="tl-filter" role="group" aria-label="Filtrar la línea de tiempo"></div>
+  <div class="card" id="timeline"></div>
+</section>
+
+<section class="block" id="rios">
+  <h2>Ríos y lluvia medida</h2>
+  <div class="two">
+    <div class="card">
+      <h3>Caudal de ríos</h3>
+      <p class="src">Lecturas de SENAMHI citadas por la prensa. Un caudal se compara con los umbrales de cada estación, que aquí no tengo.</p>
+      <div class="scroll"><table id="rivers"></table></div>
+    </div>
+    <div class="card">
+      <h3>Lluvia máxima diaria, 26 al 27 de noviembre</h3>
+      <p class="src">En milímetros. SENAMHI, citado por La República. Para escala, Infobae indica que el promedio de noviembre en Miraflores es de 1 mm por día.</p>
+      <div class="rain" id="rain"></div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="otras">
+  <h2>Otras zonas y carreteras</h2>
+  <div class="two" id="others"></div>
+</section>
+
+<section class="block" id="compartir">
+  <h2>Compartir sin desinformar</h2>
+  <p class="lead">Genera una imagen con el resumen y sus fuentes para enviar por WhatsApp o publicar. También puedes generar la de un lugar desde su ficha en el mapa.</p>
+  <div class="card share">
+    <div class="sharebtns">
+      <button class="btn" id="b-card" type="button">Generar imagen del resumen</button>
+      <button class="btn ghost" id="b-dl" type="button" disabled>Descargar imagen</button>
+      <a class="btn ghost" id="b-wa" href="#" target="_blank" rel="noopener">Enviar texto por WhatsApp</a>
+      <button class="btn ghost" id="b-copy" type="button">Copiar texto</button>
+    </div>
+    <p class="src" id="share-msg" role="status"></p>
+    <canvas id="card" width="1080" height="1350" aria-label="Vista previa de la imagen para compartir"></canvas>
+  </div>
+</section>
+
+<section class="block" id="reportar">
+  <h2>Reportar lo que ves en tu calle</h2>
+  <div class="two">
+    <div class="card">
+      <form id="form" novalidate>
+        <div class="field"><label for="f-lugar">Urbanización o calle (sin número de casa)</label><input id="f-lugar" required placeholder="Ejemplo: Urb. Los Bancarios, cerca del parque"></div>
+        <div class="field"><label for="f-dist">Distrito</label><input id="f-dist" required placeholder="Ejemplo: Castilla"></div>
+        <div class="field"><label for="f-tipo">Qué ves</label>
+          <select id="f-tipo"><option>Calle inundada</option><option>Río o quebrada creciendo</option><option>Casa con agua adentro</option><option>Vía bloqueada</option><option>Sin luz o sin agua</option><option>Otro</option></select></div>
+        <div class="field"><label for="f-nivel">Altura aproximada del agua</label>
+          <select id="f-nivel"><option>No aplica</option><option>Hasta el tobillo</option><option>Hasta la rodilla</option><option>Hasta la cintura</option><option>Más arriba</option></select></div>
+        <div class="field"><label for="f-hora">Hora aproximada</label><input id="f-hora" placeholder="Ejemplo: hoy 18:30"></div>
+        <div class="field"><label for="f-det">Detalle</label><textarea id="f-det" rows="3" placeholder="Qué pasa y desde cuándo"></textarea></div>
+        <div class="sharebtns">
+          <a class="btn" id="f-wa" href="#" target="_blank" rel="noopener">Enviar por WhatsApp</a>
+          <button class="btn ghost" id="f-copy" type="button">Copiar mensaje</button>
+        </div>
+        <p class="src" id="f-msg" role="status"></p>
+      </form>
+    </div>
+    <div class="card">
+      <h3>Cómo se publica un reporte</h3>
+      <ol class="steps">
+        <li>Llega como <strong>sin verificar</strong> y no aparece en el mapa.</li>
+        <li>Se revisa que tenga lugar y hora, y que no sea un video de otra fecha.</li>
+        <li>Sube de nivel solo si lo confirma una segunda fuente independiente o una entidad oficial.</li>
+        <li>Nunca se publican nombres, teléfonos ni direcciones de casas.</li>
+      </ol>
+      <p class="src">Adjunta tu foto o video en el mismo chat de WhatsApp, con la hora a la que lo tomaste. Si estás en peligro, llama primero a emergencias: INDECI 115, Bomberos 116, Policía 105.</p>
+      <h3 style="margin-top:14px">Reportes revisados</h3>
+      <div id="reportes"></div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="hacer">
+  <h2>Qué puedo hacer</h2>
+  <div class="two">
+    <div class="card">
+      <h3>Si estás en la zona</h3>
+      <ul class="plain">
+        <li>Busca tu urbanización o distrito arriba. Si no aparece, revisa el aviso de SENAMHI y las cuentas del COER y de INDECI de tu región.</li>
+        <li>No camines ni manejes por calles inundadas. El agua turbia oculta huecos, buzones abiertos y cables.</li>
+        <li>Si hay corte de luz preventivo o agua en tu casa, no toques cables ni equipos conectados.</li>
+        <li>Mantente lejos de quebradas, canales y riberas, aunque estén calmados: pueden subir rápido.</li>
+        <li>No cruces badenes ni pasos a desnivel con agua, aunque parezca poca.</li>
+        <li>Si el agua entra a tu casa, sube a un nivel alto y pide ayuda: INDECI 115, Bomberos 116, Policía 105. Verifica los números en gob.pe/indeci.</li>
+      </ul>
+      <p class="src">Orientación general, no sustituye las instrucciones de las autoridades de tu distrito.</p>
+    </div>
+    <div class="card">
+      <h3>Si tu familia está allá y tú no</h3>
+      <ul class="plain">
+        <li>Escribe antes de llamar: las llamadas saturan las redes y las líneas de emergencia son para quien está en peligro.</li>
+        <li>Pregunta lugar exacto, si hay luz, agua y agua dentro de casa. Con eso puedes buscar su zona aquí.</li>
+        <li>Pídeles que carguen el celular y guarden documentos en una bolsa cerrada.</li>
+      </ul>
+      <h3 style="margin-top:14px">Antes de creerle o compartirle a un video</h3>
+      <ol class="steps">
+        <li><strong>¿Dónde?</strong> Pide calle o urbanización. «Piura» no basta.</li>
+        <li><strong>¿Cuándo?</strong> Busca fecha y hora. Circulan videos de lluvias anteriores.</li>
+        <li><strong>¿Quién más lo reporta?</strong> Una segunda fuente independiente cambia la confianza.</li>
+        <li><strong>¿A qué escala habla?</strong> «Hay inundaciones» no dice si a 1 km pasó lo mismo. Tampoco lo descarta.</li>
+      </ol>
+      <p class="src">Ejemplo: PerúCheck verificó que SENAMHI no pronosticó «50 mm» para Piura, como dijo un congresista. El pronóstico trimestral da probabilidad de lluvia sobre lo normal (70%), no milímetros. <a href="https://elbuho.pe/?p=443322">Ver la verificación</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="faltante">
+  <h2>Lo que todavía no sabemos</h2>
+  <div class="card">
+    <ul class="plain">
+      <li><strong>Estado del río Piura:</strong> las fuentes revisadas no dan su caudal ni su nivel. ATV recoge que especialistas atribuyen las inundaciones a la lluvia y no a desbordes de ríos; Infobae menciona desborde de canales. Revisa las estaciones en senamhi.gob.pe.</li>
+      <li><strong>Cifras oficiales al día:</strong> la más reciente que encontré es INDECI con unas 2,000 familias afectadas en Piura (27 de noviembre). No encontré un reporte primario con fallecidos y damnificados actualizado. Infobae informa de una posible primera víctima mortal, una adulta mayor sin atención médica oportuna, sin confirmación oficial en lo que revisé.</li>
+      <li><strong>Fuentes primarias:</strong> no pude abrir las páginas de SENAMHI, INDECI ni COER. Las cifras oficiales llegan citadas por la prensa.</li>
+      <li><strong>Cifras que no coinciden:</strong> familias afectadas en Ignacio Merino varían entre 600, 700 y 2,000 según quién habla y a qué escala. Un texto de RPP cita un récord de noviembre de 6.7 mm junto a una lectura de 143 mm; verifícalo con SENAMHI.</li>
+      <li><strong>Fin del aviso rojo:</strong> las fuentes dan fechas distintas, sábado 28, domingo 29 o lunes 30.</li>
+      <li><strong>San Miguel:</strong> aparece entre las zonas más afectadas, pero la fuente no precisa a qué San Miguel se refiere.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="block" id="fuentes">
+  <h2>Fuentes usadas</h2>
+  <div class="card scroll"><table><thead><tr><th>Fuente</th><th>Tipo</th></tr></thead><tbody id="srcs"></tbody></table></div>
+</section>
+
+<footer>
+  Prototipo armado con las fuentes listadas. Los datos se cargan a mano en <code>data.json</code>. Puede contener errores: si ves uno, la fuente enlazada manda sobre este resumen. Mapa base de OpenStreetMap.
+</footer>
+</div>
+
+<script src="vendor/leaflet.js"></script>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

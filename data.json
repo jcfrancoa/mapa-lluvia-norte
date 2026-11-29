@@ -1,0 +1,235 @@
+{
+  "meta": {
+    "updatedLabel": "28 nov 2026, 19:00 (hora de Lima)",
+    "note": "Las fuentes más recientes usadas son de la tarde del 28. Lo posterior no está incluido.",
+    "headline": [
+      "Aviso rojo de SENAMHI para Piura y Tumbes, con hasta 100 mm de lluvia por día previstos el sábado 28 y el domingo 29.",
+      "INDECI informó unas 2,000 familias afectadas en Piura (cifra del 27 de noviembre).",
+      "Un lugar sin reportes no es un lugar seguro: significa sin información."
+    ]
+  },
+  "alerts": [
+    {"level": "red", "title": "SENAMHI: aviso rojo para Piura y Tumbes", "body": "Vigente. Las fuentes difieren en cuándo termina: sábado 28, domingo 29 o lunes 30 de noviembre. Confirma en senamhi.gob.pe.", "src": ["infDren", "infLive", "lr28"]},
+    {"level": "amber", "title": "Pronóstico inmediato", "body": "Hasta 100 mm de lluvia por día en la costa norte el sábado 28 y el domingo 29, según SENAMHI citado por La República.", "src": ["lr28"]},
+    {"level": "amber", "title": "INDECI: quebradas en 21 regiones", "body": "Aviso 232 de 2026 por posible activación de quebradas, con provincias en alerta roja en 12 regiones. Vencía a las 13:00 del sábado 28; revisa si fue renovado en gob.pe/indeci.", "src": ["ahora", "indeci21"]},
+    {"level": "blue", "title": "ENFEN: contexto de El Niño Costero", "body": "Alerta de El Niño Costero, con magnitud extraordinaria prevista hasta febrero de 2027 (Comunicado 20 de 2026, del 13 de noviembre).", "src": ["enfen"]}
+  ],
+  "regions": [
+    {"id": "all", "name": "Norte del Perú", "lat": -5.3, "lon": -80.0, "z": 7},
+    {"id": "Tumbes", "name": "Tumbes", "lat": -3.7, "lon": -80.45, "z": 10},
+    {"id": "Piura", "name": "Piura", "lat": -5.0, "lon": -80.4, "z": 8},
+    {"id": "Lambayeque", "name": "Lambayeque", "lat": -6.3, "lon": -79.7, "z": 9}
+  ],
+  "places": [
+    {"id": "piura", "name": "Piura, Castilla y Veintiséis de Octubre", "short": "Piura ciudad", "region": "Piura", "lat": -5.1945, "lon": -80.6328, "approx": false, "status": "A",
+     "summary": "La zona con más documentación. La lluvia que empezó la tarde del jueves 26 inundó sectores bajos de la ciudad. La situación cambia mucho de una urbanización a otra.",
+     "reports": [
+       {"k": "of", "t": "INDECI informó unas 2,000 familias afectadas en Piura y envió 5 toneladas de ayuda por vía aérea (27 nov, 18:46).", "s": "lr27", "when": "27 nov"},
+       {"k": "of", "t": "El COER registra más de 2,000 familias afectadas en áreas urbanas de Sullana, Piura y Morropón en conjunto.", "s": "com", "when": "27 nov"},
+       {"k": "of", "t": "El Ejército evacúa en botes en Ignacio Merino, con prioridad para adultos mayores, niños y pacientes. Opera trasvasadores en El Chilcal (también escrito El Chical) e Ignacio Merino.", "s": "lr27", "when": "27 nov"},
+       {"k": "pr", "t": "Ignacio Merino: agua a la altura de los hombros y rescates en balsa. Siete cuadras inundadas en la II Etapa según el seguimiento en vivo. RPP titula unas 700 familias afectadas.", "s": "inf27", "when": "27 nov"},
+       {"k": "au", "t": "El Chilcal: un vecino afectado habla de unas 600 familias. Es un testimonio, no una cifra oficial.", "s": "rpp", "when": "27 nov"},
+       {"k": "ci", "t": "Publicación en X citada por La República: familias aisladas en Ignacio Merino con escasez de alimentos y agua. Sin verificar.", "s": "lr27", "when": "27 nov, 20:04"},
+       {"k": "pr", "t": "Los Bancarios I Etapa: familias se movilizan en botes. Av. Próceres bloqueada por aniego. Calles inundadas en la plaza de Armas y la plaza Tres Culturas.", "s": "lr27", "when": "27 nov"},
+       {"k": "pr", "t": "Pachitea: viviendas inundadas. Hospital Cayetano Heredia: agua en algunos ambientes. EsSalud reubicó 11 pacientes de UVICLIN y 5 de UCIN por filtraciones.", "s": "inf27", "when": "27 nov"},
+       {"k": "au", "t": "El Bosque (Castilla): corte eléctrico y colapso de desagües, según el presidente de la junta vecinal.", "s": "rpp", "when": "27 nov"},
+       {"k": "pr", "t": "Los Olivos: colapso de una vivienda y casas inhabitables. Sede de la Región Policial inundada. Patio de la Facultad de Ciencias Administrativas de la UNP inundado, según la universidad.", "s": "lr28", "when": "27 y 28 nov"},
+       {"k": "of", "t": "La Dirección Regional de Educación adelantó el fin de clases de Educación Básica. La EPS Grau paralizó temporalmente pozos y estaciones de bombeo. Varias entidades suspendieron atención.", "s": "lr27", "when": "27 nov"},
+       {"k": "pr", "t": "Drenaje: de 55 sistemas de evacuación de lluvia del Ministerio de Vivienda en el norte, cinco estaban operativos en Piura. La lluvia superó su capacidad y un equipo estuvo apagado más de tres horas por riesgo eléctrico.", "s": "infDren", "when": "28 nov"},
+       {"k": "es", "t": "Abraham Levy, meteorólogo, habló de la mayor tormenta desde 2017. Es su valoración, no una cifra oficial.", "s": "inf27", "when": "27 nov"}
+     ],
+     "rain": [
+       {"l": "Miraflores (Piura)", "mm": 143, "w": "máximo diario, 26 al 27 nov", "s": "lr27"},
+       {"l": "Piura (estación)", "mm": 117.6, "w": "hasta las 08:23 del 27 nov", "s": "lr27"},
+       {"l": "Castilla", "mm": 107.2, "w": "12 horas, 27 nov", "s": "rpp"}
+     ],
+     "gap": "No encontré el estado del río Piura en estas fuentes. Para saber si tu cuadra está afectada, busca tu urbanización abajo y ábrela en el mapa real.",
+     "urbs": ["Ignacio Merino", "El Chilcal", "Los Bancarios", "Pachitea", "Los Olivos", "El Bosque", "Hospital Cayetano Heredia", "Avenida Próceres", "Universidad Nacional de Piura"],
+     "osmq": "Piura, Perú"},
+
+    {"id": "sullana", "name": "Sullana y Mallares", "short": "Sullana", "region": "Piura", "lat": -4.9039, "lon": -80.6853, "approx": false, "status": "A",
+     "summary": "El alcalde provincial pidió ayuda al Gobierno. Mallares figura entre los distritos más afectados.",
+     "reports": [
+       {"k": "of", "t": "Los alcaldes de Sullana y Morropón pidieron intervención inmediata. El COER registra más de 2,000 familias afectadas en conjunto.", "s": "com", "when": "27 nov"},
+       {"k": "au", "t": "El alcalde de Sullana reporta activación del Canal Vía y pide apoyo del Gobierno central.", "s": "rpp", "when": "27 nov"},
+       {"k": "pr", "t": "Mallares, Morropón y San Miguel entre las zonas más afectadas: agua en viviendas e interrupción del tránsito.", "s": "infDren", "when": "28 nov"},
+       {"k": "pr", "t": "Casi 2,000 familias damnificadas entre Sullana y Piura ciudad tras casi 12 horas de lluvia. Se atribuye a la lluvia y no a desbordes de ríos.", "s": "atv", "when": "27 nov"},
+       {"k": "ci", "t": "Nueva lluvia reportada en Sullana el 28 de noviembre. Reporte ciudadano, sin verificar.", "s": "infLive", "when": "28 nov"}
+     ],
+     "rain": [{"l": "Mallares", "mm": 109, "w": "máximo diario, 26 al 27 nov", "s": "lr27"}],
+     "gap": "Sin cifras por distrito en las fuentes revisadas.", "osmq": "Sullana, Piura, Perú"},
+
+    {"id": "lancones", "name": "Lancones y río Chira", "short": "Lancones", "region": "Piura", "lat": -4.5830, "lon": -80.4830, "approx": true, "status": "A",
+     "summary": "SENAMHI reportó el río Chira sobre el umbral rojo el viernes 27 y el río Alamor en naranja.",
+     "reports": [
+       {"k": "of", "t": "Río Chira en La Ardilla: 1,446.87 m³/s a las 04:00 (naranja) y 2,076.92 m³/s a las 05:00 (rojo), con umbral rojo superado en Lancones.", "s": "rpp", "when": "27 nov"},
+       {"k": "of", "t": "Río Alamor, estación Alamor (Lancones): 322.26 m³/s, umbral naranja, con caudal en aumento.", "s": "rpp", "when": "27 nov"}
+     ],
+     "rain": [{"l": "La Ardilla", "mm": 115.6, "w": "máximo diario, 26 al 27 nov", "s": "lr27"}, {"l": "El Chira", "mm": 103, "w": "máximo diario, 26 al 27 nov", "s": "lr27"}],
+     "gap": "No tengo lecturas del río Chira posteriores al viernes por la mañana.", "osmq": "Lancones, Piura, Perú"},
+
+    {"id": "morropon", "name": "Morropón", "short": "Morropón", "region": "Piura", "lat": -5.1830, "lon": -79.9760, "approx": false, "status": "A",
+     "summary": "Afectación con petición de ayuda del alcalde provincial y quebradas activas en la provincia.",
+     "reports": [
+       {"k": "of", "t": "El alcalde provincial de Morropón pidió ayuda al Gobierno junto con el de Sullana.", "s": "com", "when": "27 nov"},
+       {"k": "pr", "t": "Morropón entre las zonas más afectadas: agua en viviendas e interrupción del tránsito.", "s": "infDren", "when": "28 nov"},
+       {"k": "pr", "t": "Yamango (Morropón): el Ejército rescató a dos docentes aisladas por la quebrada Piscán.", "s": "rpp", "when": "27 nov"},
+       {"k": "pr", "t": "Quebradas activadas en Morropón, Ayabaca y Huancabamba. Infobae cuenta al menos diez.", "s": "infLive", "when": "28 nov"}
+     ],
+     "rain": [{"l": "Morropón", "mm": 94.8, "w": "máximo diario, 26 al 27 nov", "s": "lr27"}],
+     "gap": "Sin cifras de familias por distrito.", "osmq": "Morropón, Piura, Perú"},
+
+    {"id": "tambogrande", "name": "Tambogrande", "short": "Tambogrande", "region": "Piura", "lat": -4.9300, "lon": -80.3400, "approx": false, "status": "A",
+     "summary": "El COEN reportó daños por la activación de una quebrada.",
+     "reports": [
+       {"k": "of", "t": "COEN: la activación de la quebrada Miraflores dañó viviendas en Tambo Grande y dejó sin acceso a Sestiadero y Tinajones.", "s": "rpp", "when": "27 nov"}
+     ],
+     "rain": [], "gap": "No hay cifras de afectados ni lluvia propia en las fuentes revisadas.", "osmq": "Tambogrande, Piura, Perú"},
+
+    {"id": "chulucanas", "name": "Chulucanas", "short": "Chulucanas", "region": "Piura", "lat": -5.0960, "lon": -80.1620, "approx": false, "status": "C", "lab": "l",
+     "summary": "Hay lluvia reciente y pronóstico fuerte, pero no encontré daños puntuales publicados. Pertenece a Morropón, donde sí hay afectación.",
+     "reports": [
+       {"k": "of", "t": "Pronóstico de SENAMHI: 70 a más de 100 mm, con concentración en Catacaos, Chulucanas y Piedra.", "s": "rpp", "when": "27 nov"},
+       {"k": "ci", "t": "Nueva lluvia reportada el 28 de noviembre. Reporte ciudadano, sin verificar.", "s": "infLive", "when": "28 nov"}
+     ],
+     "rain": [], "gap": "Sin reportes de daños. Eso no equivale a estar sin riesgo.", "osmq": "Chulucanas, Piura, Perú"},
+
+    {"id": "catacaos", "name": "Catacaos", "short": "Catacaos", "region": "Piura", "lat": -5.2680, "lon": -80.6760, "approx": false, "status": "C",
+     "summary": "Se pronosticó una concentración fuerte de lluvia. No encontré reportes de daños puntuales.",
+     "reports": [
+       {"k": "of", "t": "Pronóstico de SENAMHI: 70 a más de 100 mm, con concentración en Catacaos, Chulucanas y Piedra.", "s": "rpp", "when": "27 nov"}
+     ],
+     "rain": [], "gap": "Sin información de daños en las fuentes revisadas. No significa que no los haya.", "osmq": "Catacaos, Piura, Perú"},
+
+    {"id": "ayabaca", "name": "Ayabaca", "short": "Ayabaca", "region": "Piura", "lat": -4.6417, "lon": -79.7167, "approx": false, "status": "B", "lab": "l",
+     "summary": "Se reportan quebradas activadas en la provincia. La prensa no precisa en qué lugares.",
+     "reports": [
+       {"k": "pr", "t": "Quebradas activadas en Ayabaca, Morropón y Huancabamba.", "s": "inf27", "when": "27 nov"},
+       {"k": "of", "t": "SENAMHI previó lluvias ligeras a moderadas en Sullana, Talara y Ayabaca para las dos horas siguientes a las 15:06.", "s": "lr27", "when": "27 nov"}
+     ],
+     "rain": [], "gap": "Sin lugares ni daños concretos en las fuentes revisadas.", "osmq": "Ayabaca, Piura, Perú"},
+
+    {"id": "huancabamba", "name": "Huancabamba", "short": "Huancabamba", "region": "Piura", "lat": -5.2383, "lon": -79.4517, "approx": false, "status": "B", "lab": "l",
+     "summary": "Se reportan quebradas activadas en la provincia. La prensa no precisa en qué lugares.",
+     "reports": [{"k": "pr", "t": "Quebradas activadas en Huancabamba, Morropón y Ayabaca.", "s": "inf27", "when": "27 nov"}],
+     "rain": [], "gap": "Sin lugares ni daños concretos en las fuentes revisadas.", "osmq": "Huancabamba, Piura, Perú"},
+
+    {"id": "sechura", "name": "Sechura", "short": "Sechura", "region": "Piura", "lat": -5.5570, "lon": -80.8220, "approx": false, "status": "D",
+     "summary": "Dentro de la región con aviso rojo. No encontré reportes puntuales.", "reports": [], "rain": [],
+     "gap": "Sin información en las fuentes revisadas. No significa que no haya afectación.", "osmq": "Sechura, Piura, Perú"},
+    {"id": "paita", "name": "Paita", "short": "Paita", "region": "Piura", "lat": -5.0890, "lon": -81.1140, "approx": false, "status": "D",
+     "summary": "Dentro de la región con aviso rojo. No encontré reportes puntuales.", "reports": [], "rain": [],
+     "gap": "Sin información en las fuentes revisadas. No significa que no haya afectación.", "osmq": "Paita, Piura, Perú"},
+    {"id": "talara", "name": "Talara", "short": "Talara", "region": "Piura", "lat": -4.5772, "lon": -81.2719, "approx": false, "status": "C",
+     "summary": "Hubo previsión de lluvias ligeras a moderadas. No encontré reportes de daños.",
+     "reports": [{"k": "of", "t": "SENAMHI previó lluvias ligeras a moderadas en Sullana, Talara y Ayabaca para las dos horas siguientes a las 15:06.", "s": "lr27", "when": "27 nov"}],
+     "rain": [], "gap": "Sin información de daños en las fuentes revisadas.", "osmq": "Talara, Piura, Perú"},
+
+    {"id": "tumbes", "name": "Tumbes y alrededores", "short": "Tumbes", "region": "Tumbes", "lat": -3.5669, "lon": -80.4515, "approx": false, "status": "A",
+     "summary": "Desborde del río Tumbes, rescates y problemas de agua potable. INDECI reporta daños en viviendas e infraestructura de transporte en varios sectores.",
+     "reports": [
+       {"k": "of", "t": "INDECI: los sectores Tumbes, Pampa Grande y Andrés Araujo Morán registraron daños en viviendas e infraestructura de transporte por lluvias desde la noche del 25.", "s": "tc", "when": "27 nov"},
+       {"k": "of", "t": "Río Tumbes en El Tigre: 1,907.89 m³/s a las 07:00 del 27 nov, sobre el umbral rojo. A las 06:00 del 28 nov: 978.99 m³/s, umbral naranja. Pico de 2,127.09 m³/s en Cabo Inga.", "s": "lr27,infLive", "when": "27 y 28 nov"},
+       {"k": "of", "t": "Las plantas La Peña y Los Cedros están suspendidas. 6 de 21 cisternas abastecen a 3,128 familias.", "s": "lr27", "when": "27 nov"},
+       {"k": "pr", "t": "Siete ganaderos rescatados en Cuatrero de los Pacheco (Pampas de Hospital) tras el desborde del río Tumbes.", "s": "lr27", "when": "27 nov"},
+       {"k": "of", "t": "SENAMHI pide evitar riberas y actividades en el cauce en El Prado Bajo, Carretas, El Prado, Prado Alto, Limón, Oidor, Pampas de Hospital, Tacural, Cerro Blanco, Cruz Blanca, Santa María, Casa Blanqueada, Francos y Garbanzal.", "s": "infLive", "when": "28 nov"}
+     ],
+     "rain": [{"l": "Tumbes (estación)", "mm": 19.8, "w": "26 nov por la noche, según Levy", "s": "inf27"}],
+     "gap": "No encontré cifras oficiales de afectados en Tumbes.", "osmq": "Tumbes, Perú"},
+    {"id": "corrales", "name": "Corrales (Tumbes)", "short": "Corrales", "region": "Tumbes", "lat": -3.6140, "lon": -80.4810, "approx": true, "status": "B",
+     "summary": "Inundación en la Panamericana Norte tras el desborde del río.",
+     "reports": [{"k": "pr", "t": "Panamericana Norte, sector La Variante: inundación tras el desborde del río. Una vivienda inundada.", "s": "infLive", "when": "28 nov"}],
+     "rain": [], "gap": "Ubicación aproximada del distrito.", "osmq": "Corrales, Tumbes, Perú"},
+
+    {"id": "pacora", "name": "Pacora (Lambayeque)", "short": "Pacora", "region": "Lambayeque", "lat": -6.3167, "lon": -79.8500, "approx": true, "status": "B",
+     "summary": "El río La Leche se desbordó en el sector Las Juntas Bajas, según la autoridad local.",
+     "reports": [{"k": "au", "t": "El alcalde electo, Víctor Becerra, dijo que el río La Leche se desbordó y afecta a unas mil personas en Las Juntas Bajas. Cifra de autoridad local, no oficial nacional.", "s": "rpp", "when": "27 nov"}],
+     "rain": [], "gap": "Ubicación aproximada del distrito. Sin cifra consolidada.", "osmq": "Pacora, Lambayeque, Perú"},
+    {"id": "olmos", "name": "Olmos", "short": "Olmos", "region": "Lambayeque", "lat": -5.9833, "lon": -79.7500, "approx": false, "status": "C", "lab": "l",
+     "summary": "SENAMHI midió más de 70 mm en 24 horas. No encontré daños puntuales publicados.",
+     "reports": [{"k": "of", "t": "Olmos y Motupe superaron 70 mm en 24 horas.", "s": "lr27", "when": "27 nov, 09:33"}],
+     "rain": [], "gap": "Sin información de daños en las fuentes revisadas.", "osmq": "Olmos, Lambayeque, Perú"},
+    {"id": "motupe", "name": "Motupe", "short": "Motupe", "region": "Lambayeque", "lat": -6.1500, "lon": -79.7167, "approx": false, "status": "C", "lab": "l",
+     "summary": "SENAMHI midió más de 70 mm en 24 horas. No encontré daños puntuales publicados.",
+     "reports": [{"k": "of", "t": "Olmos y Motupe superaron 70 mm en 24 horas.", "s": "lr27", "when": "27 nov, 09:33"}],
+     "rain": [], "gap": "Sin información de daños en las fuentes revisadas.", "osmq": "Motupe, Lambayeque, Perú"},
+    {"id": "chongoyape", "name": "Chongoyape (Lambayeque)", "short": "Chongoyape", "region": "Lambayeque", "lat": -6.6333, "lon": -79.3833, "approx": false, "status": "B",
+     "summary": "El badén Juana Ríos con caudal elevado restringe el paso entre Chiclayo y la provincia de Chota.",
+     "reports": [
+       {"k": "pr", "t": "Badén Juana Ríos con caudal elevado. Se cruza en tractor o cargador frontal, pagando.", "s": "lr27", "when": "27 nov, 11:27"},
+       {"k": "ci", "t": "Un vecino reportó lluvia intensa en Chongoyape desde las 14:00 del jueves. Sin verificar.", "s": "rpp", "when": "26 nov"}
+     ],
+     "rain": [], "gap": "No cruces badenes con agua corriendo aunque parezca poca.", "osmq": "Chongoyape, Lambayeque, Perú"}
+  ],
+  "otherRegions": [
+    {"name": "Cajamarca", "text": "SENAMHI registró 134.3 mm en Tocmoche, un récord que supera los 130.8 mm del 9 de marzo de 2023. Hay restricciones en la ruta hacia Chota. SENAMHI previó lluvias moderadas a extremas hasta el 28.", "s": "lr27"},
+    {"name": "Áncash", "text": "COER Áncash confirmó un huaico que bloquea la carretera Huaraz-Casma.", "s": "rpp"},
+    {"name": "Lima, zonas altas", "text": "SENAMHI reportó lluvias intensas en cuencas medias y altas de los ríos Chillón, Rímac y Lurín (Canta, Matucana). No encontré reportes de daños en la ciudad.", "s": "lr27"},
+    {"name": "Carreteras del norte", "text": "SUTRAN reportó 10 alertas viales: 3 vías interrumpidas y 7 con tránsito restringido, entre Piura, Lambayeque, Cajamarca y Áncash. El MTC reporta 26 puentes en riesgo. SUTRAN pide no cruzar pasos a desnivel inundados aunque el agua parezca poco profunda.", "s": "lr27,mtc"}
+  ],
+  "rivers": [
+    {"r": "Tumbes", "st": "El Tigre (San Jacinto)", "v": 1907.89, "lvl": "red", "w": "27 nov, 07:00", "s": "lr27"},
+    {"r": "Tumbes", "st": "Cabo Inga (pico)", "v": 2127.09, "lvl": "red", "w": "27 nov, madrugada", "s": "infLive"},
+    {"r": "Tumbes", "st": "El Tigre (San Jacinto)", "v": 978.99, "lvl": "orange", "w": "28 nov, 06:00", "s": "infLive"},
+    {"r": "Chira", "st": "La Ardilla", "v": 2076.92, "lvl": "red", "w": "27 nov, 05:00", "s": "rpp"},
+    {"r": "Alamor", "st": "Alamor (Lancones)", "v": 322.26, "lvl": "orange", "w": "27 nov, tarde", "s": "rpp"},
+    {"r": "Piura", "st": "Sin dato en las fuentes revisadas", "v": null, "lvl": "none", "w": "", "s": ""}
+  ],
+  "rainTable": [
+    {"l": "Miraflores (Piura)", "mm": 143},
+    {"l": "Tocmoche (Cajamarca)", "mm": 134.3},
+    {"l": "Piura", "mm": 117.6},
+    {"l": "La Ardilla", "mm": 115.6},
+    {"l": "Mallares", "mm": 109},
+    {"l": "Castilla (12 h)", "mm": 107.2},
+    {"l": "El Chira", "mm": 103},
+    {"l": "Morropón", "mm": 94.8},
+    {"l": "San Miguel", "mm": 93.3},
+    {"l": "Olmos (más de)", "mm": 70},
+    {"l": "Motupe (más de)", "mm": 70}
+  ],
+  "timeline": [
+    {"d": "Jueves 26 de noviembre", "e": [
+      {"h": "17:00", "reg": "Piura", "k": "pr", "t": "Comienza la lluvia intensa en Piura. Calles principales inundadas y tránsito colapsado.", "s": "rpp"}
+    ]},
+    {"d": "Viernes 27 de noviembre", "e": [
+      {"h": "04:00", "reg": "Piura", "k": "of", "t": "Río Chira en La Ardilla: 1,446.87 m³/s, umbral naranja.", "s": "rpp"},
+      {"h": "05:00", "reg": "Piura", "k": "of", "t": "Río Chira en La Ardilla: 2,076.92 m³/s, umbral rojo.", "s": "rpp"},
+      {"h": "07:00", "reg": "Tumbes", "k": "of", "t": "Río Tumbes en El Tigre: 1,907.89 m³/s, sobre el umbral rojo.", "s": "lr27"},
+      {"h": "08:23", "reg": "Piura", "k": "of", "t": "Estación Piura: 117.6 mm acumulados. Intensidad máxima de 44.5 mm por hora.", "s": "lr27"},
+      {"h": "09:15", "reg": "Piura", "k": "of", "t": "La Dirección Regional de Educación adelanta el fin de clases de Educación Básica.", "s": "lr27"},
+      {"h": "09:33", "reg": "Lambayeque", "k": "of", "t": "Olmos y Motupe superan 70 mm en 24 horas.", "s": "lr27"},
+      {"h": "09:45", "reg": "Piura", "k": "pr", "t": "La Policía rescata a 4 personas atrapadas más de seis horas en la DREP (Veintiséis de Octubre).", "s": "lr27"},
+      {"h": "12:07", "reg": "Piura", "k": "of", "t": "La EPS Grau paraliza temporalmente pozos, reservorios y estaciones de bombeo.", "s": "lr27"},
+      {"h": "12:43", "reg": "Cajamarca", "k": "of", "t": "Récord de lluvia en Tocmoche (134.3 mm). Miraflores 143 mm y Mallares 109 mm.", "s": "lr27"},
+      {"h": "14:05", "reg": "Piura", "k": "of", "t": "El Ejército evacúa en botes en Ignacio Merino.", "s": "lr27"},
+      {"h": "14:30", "reg": "Tumbes", "k": "of", "t": "Plantas de agua suspendidas. 6 de 21 cisternas abastecen a 3,128 familias.", "s": "lr27"},
+      {"h": "15:27", "reg": "Tumbes", "k": "pr", "t": "Rescate de siete ganaderos en Pampas de Hospital tras el desborde del río Tumbes.", "s": "lr27"},
+      {"h": "15:45", "reg": "Piura", "k": "of", "t": "SUTRAN reporta 10 alertas viales: 3 vías interrumpidas y 7 con tránsito restringido.", "s": "lr27"},
+      {"h": "18:46", "reg": "Piura", "k": "of", "t": "INDECI: unas 2,000 familias afectadas en Piura. 5 toneladas de ayuda enviadas por vía aérea.", "s": "lr27"},
+      {"h": "Noche", "reg": "Tumbes", "k": "of", "t": "Río Tumbes en El Tigre: 980.74 m³/s (naranja) y luego 1,125.97 m³/s (extremo).", "s": "rpp"}
+    ]},
+    {"d": "Sábado 28 de noviembre", "e": [
+      {"h": "06:00", "reg": "Tumbes", "k": "of", "t": "Río Tumbes en El Tigre: 978.99 m³/s, umbral naranja.", "s": "infLive"},
+      {"h": "Mañana", "reg": "Piura", "k": "pr", "t": "Nuevas lluvias en Piura. La presidenta supervisa zonas afectadas. Se mantienen cortes preventivos de electricidad en zonas inundadas.", "s": "infLive"},
+      {"h": "Tarde", "reg": "Piura", "k": "of", "t": "El MTC reporta 26 puentes en riesgo en el norte.", "s": "mtc"}
+    ]}
+  ],
+  "reportes": [],
+  "sources": {
+    "inf27": {"n": "Infobae, 27 de noviembre", "u": "https://www.infobae.com/peru/2026/11/27/lluvias-extremas-en-piura-en-una-noche-cayo-lo-que-llueve-en-un-ano-y-fue-la-mayor-tormenta-desde-2017/", "t": "Prensa"},
+    "infDren": {"n": "Infobae, 28 de noviembre (drenaje)", "u": "https://www.infobae.com/peru/2026/11/28/emergencia-en-piura-por-que-el-sistema-de-drenaje-de-piura-no-pudo-contener-las-lluvias-extremas/", "t": "Prensa, cita a SENAMHI"},
+    "infLive": {"n": "Infobae, 28 de noviembre (en vivo)", "u": "https://www.infobae.com/peru/2026/11/28/emergencia-por-lluvias-extremas-en-vivo-nuevas-precipitaciones-azotan-piura-y-tumbes-y-senamhi-recomienda-evitar-acercarse-a-las-riberas-en-estas-zonas/", "t": "Prensa, cita a SENAMHI e INDECI"},
+    "lr27": {"n": "La República, 27 de noviembre (en vivo)", "u": "https://larepublica.pe/sociedad/2026/11/27/lluvias-en-piura-hoy-en-vivo-ultimas-noticias-sobre-calles-inundadas-colapsos-de-desagues-pronosticos-de-senamhi-y-el-fenomeno-el-nino-1216944", "t": "Prensa, cita a entidades oficiales"},
+    "lr28": {"n": "La República, 28 de noviembre (en vivo)", "u": "https://larepublica.pe/sociedad/2026/11/28/lluvias-extremas-en-piura-hoy-en-vivo-fuertes-precipitaciones-azotan-costa-norte-del-peru-este-28-de-noviembre-2326268", "t": "Prensa, cita a SENAMHI"},
+    "rpp": {"n": "RPP, seguimiento del 26 al 28 de noviembre", "u": "https://rpp.pe/peru/actualidad/emergencia-en-piura-lluvias-torrenciales-inundan-zonas-vulnerables-de-la-ciudad-live-3730", "t": "Prensa, cita a SENAMHI, INDECI y COEN"},
+    "com": {"n": "El Comercio", "u": "https://elcomercio.pe/peru/piura/alcaldes-de-piura-piden-ayuda-urgente-al-gobierno-tras-intensas-lluvias-que-dejan-inundaciones-y-unas-2-mil-familias-afectadas-ultimas-noticia/", "t": "Prensa, cita al COER"},
+    "atv": {"n": "ATV", "u": "https://www.atv.pe/noticia/piura-emergencia-lluvias/", "t": "Prensa"},
+    "tc": {"n": "TC Televisión, reporte de INDECI", "u": "https://tctelevision.com/lo-ultimo/lluvias-extremas-inundan-piura-y-tumbes-y-elevan-la-alerta-por-el-nino-en-peru/", "t": "Prensa, cita a INDECI"},
+    "ahora": {"n": "Ahora, aviso 232 de INDECI", "u": "https://ahora.com.pe/regional/indeci-alerta-huaicos-21-regiones-huanuco", "t": "Prensa, cita a INDECI"},
+    "indeci21": {"n": "Infobae, INDECI y 21 regiones", "u": "https://www.infobae.com/peru/2026/11/28/indeci-alerta-por-posibles-huaicos-en-21-regiones-estas-son-las-provincias-que-podrian-activar-quebradas/", "t": "Prensa, cita a INDECI"},
+    "mtc": {"n": "Infobae, 26 puentes en riesgo", "u": "https://www.infobae.com/peru/2026/11/28/fenomeno-el-nino-amenaza-la-conectividad-en-el-norte-del-peru-mtc-reporta-26-puentes-en-riesgo/", "t": "Prensa, cita al MTC"},
+    "enfen": {"n": "Expreso, sobre el Comunicado ENFEN 20 de 2026", "u": "https://www.expreso.com.pe/actualidad/efectos-de-el-nino-costero-se-prolongarian-hasta-julio-de-2027-lima-noticia/1332096/", "t": "Prensa, cita a ENFEN"},
+    "check": {"n": "PerúCheck, vía El Búho", "u": "https://elbuho.pe/?p=443322", "t": "Verificación"}
+  }
+}
