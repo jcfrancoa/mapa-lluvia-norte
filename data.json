@@ -73,6 +73,13 @@
    "lat": -6.3,
    "lon": -79.7,
    "z": 9
+  },
+  {
+   "id": "La Libertad",
+   "name": "La Libertad",
+   "lat": -8.0,
+   "lon": -79.0,
+   "z": 9
   }
  ],
  "places": [
@@ -728,6 +735,166 @@
    "rain": [],
    "gap": "Sin reportes de Máncora para el 26 al 28 de noviembre. Si estás ahí o tienes familia, mira las quebradas Fernández y Cabo Blanco y consulta a la municipalidad y a INDECI.",
    "osmq": "Máncora, Talara, Piura, Perú"
+  },
+  {
+   "id": "curamori",
+   "name": "Cura Mori (Bajo Piura)",
+   "short": "Cura Mori",
+   "region": "Piura",
+   "lat": -5.32,
+   "lon": -80.68,
+   "approx": true,
+   "status": "D",
+   "summary": "Sin reportes de este lugar para el 26 al 28 de noviembre en las fuentes revisadas. Eso no significa que esté tranquilo, solo que no hay información. Aparece en los eventos grandes porque está en el Bajo Piura, aguas abajo de la ciudad.",
+   "reports": [
+    {
+     "k": "pr",
+     "t": "En 2017 el desborde del río Piura inundó por completo Catacaos y Cura Mori.",
+     "s": "mon17",
+     "when": "2017"
+    },
+    {
+     "k": "pr",
+     "t": "En diciembre de 2019 fue de nuevo uno de los siete distritos afectados por lluvias intensas.",
+     "s": "lr19",
+     "when": "2019"
+    }
+   ],
+   "rain": [],
+   "gap": "Mira el estado del río Piura aguas arriba y el COER Piura. Un dato del río en la ciudad ayuda a anticipar el Bajo Piura.",
+   "osmq": "Cura Mori, Piura, Perú"
+  },
+  {
+   "id": "laarena",
+   "name": "La Arena y La Unión",
+   "short": "La Arena",
+   "region": "Piura",
+   "lat": -5.38,
+   "lon": -80.72,
+   "approx": true,
+   "status": "D",
+   "summary": "Sin reportes de este lugar para el 26 al 28 de noviembre en las fuentes revisadas. Eso no significa que esté tranquilo, solo que no hay información. Distritos del Bajo Piura que el COER Piura ha nombrado entre los más golpeados en lluvias anteriores.",
+   "reports": [
+    {
+     "k": "pr",
+     "t": "En 2019 La Arena estuvo entre los siete distritos con viviendas, carreteras y centros de salud afectados.",
+     "s": "lr19",
+     "when": "2019"
+    }
+   ],
+   "rain": [],
+   "gap": "Ubicación aproximada. Consulta al COER Piura y a tu municipalidad.",
+   "osmq": "La Arena, Piura, Perú"
+  },
+  {
+   "id": "chiclayo",
+   "name": "Chiclayo",
+   "short": "Chiclayo",
+   "region": "Lambayeque",
+   "lat": -6.7714,
+   "lon": -79.8409,
+   "approx": false,
+   "status": "D",
+   "summary": "Sin reportes de este lugar para el 26 al 28 de noviembre en las fuentes revisadas. Eso no significa que esté tranquilo, solo que no hay información. En 2023 el COEN la puso en alerta roja junto a Ferreñafe y Lambayeque, y en 2017 fue la segunda región más golpeada.",
+   "reports": [
+    {
+     "k": "pr",
+     "t": "Marzo de 2023: Chiclayo, Ferreñafe y Lambayeque en alerta roja del COEN por el ciclón Yaku.",
+     "s": "inf23",
+     "when": "2023"
+    }
+   ],
+   "rain": [],
+   "gap": "Para ver qué pasa hoy en Lambayeque, mira el COER Lambayeque y los reportes de Olmos, Motupe y Chongoyape en este mapa.",
+   "osmq": "Chiclayo, Lambayeque, Perú"
+  },
+  {
+   "id": "lambayeque",
+   "name": "Lambayeque (ciudad)",
+   "short": "Lambayeque",
+   "region": "Lambayeque",
+   "lat": -6.7011,
+   "lon": -79.9061,
+   "approx": false,
+   "status": "D",
+   "summary": "Sin reportes de este lugar para el 26 al 28 de noviembre en las fuentes revisadas. Eso no significa que esté tranquilo, solo que no hay información. En 2023 estuvo en alerta roja del COEN, con Chiclayo y Ferreñafe.",
+   "reports": [
+    {
+     "k": "pr",
+     "t": "Marzo de 2023: ciudad de Lambayeque en alerta roja del COEN por el ciclón Yaku.",
+     "s": "inf23",
+     "when": "2023"
+    }
+   ],
+   "rain": [],
+   "gap": "Consulta al COER Lambayeque y a tu municipalidad.",
+   "osmq": "Lambayeque, Lambayeque, Perú"
+  },
+  {
+   "id": "ferrenafe",
+   "name": "Ferreñafe",
+   "short": "Ferreñafe",
+   "region": "Lambayeque",
+   "lat": -6.6389,
+   "lon": -79.7878,
+   "approx": false,
+   "status": "D",
+   "summary": "Sin reportes de este lugar para el 26 al 28 de noviembre en las fuentes revisadas. Eso no significa que esté tranquilo, solo que no hay información. En 2023 estuvo en alerta roja del COEN, con Chiclayo y Lambayeque.",
+   "reports": [
+    {
+     "k": "pr",
+     "t": "Marzo de 2023: Ferreñafe en alerta roja del COEN por el ciclón Yaku.",
+     "s": "inf23",
+     "when": "2023"
+    }
+   ],
+   "rain": [],
+   "gap": "Consulta al COER Lambayeque y a tu municipalidad.",
+   "osmq": "Ferreñafe, Lambayeque, Perú"
+  },
+  {
+   "id": "trujillo",
+   "name": "Trujillo",
+   "short": "Trujillo",
+   "region": "La Libertad",
+   "lat": -8.1116,
+   "lon": -79.0288,
+   "approx": false,
+   "status": "D",
+   "summary": "Sin reportes de este lugar para el 26 al 28 de noviembre en las fuentes revisadas. Eso no significa que esté tranquilo, solo que no hay información. En 2017 fue de las ciudades más golpeadas del norte, después de Piura y Chiclayo. Hoy está fuera de la zona con más reportes.",
+   "reports": [
+    {
+     "k": "pr",
+     "t": "Marzo de 2017: Trujillo resistía las lluvias y hubo puente aéreo entre Piura, Chiclayo y Trujillo.",
+     "s": "ec17",
+     "when": "2017"
+    }
+   ],
+   "rain": [],
+   "gap": "Consulta al COER La Libertad y a SENAMHI para tu zona.",
+   "osmq": "Trujillo, La Libertad, Perú"
+  },
+  {
+   "id": "losorganos",
+   "name": "Los Órganos (Talara)",
+   "short": "Los Órganos",
+   "region": "Piura",
+   "lat": -4.1767,
+   "lon": -81.1333,
+   "approx": false,
+   "status": "D",
+   "summary": "Sin reportes de este lugar para el 26 al 28 de noviembre en las fuentes revisadas. Eso no significa que esté tranquilo, solo que no hay información. Vecino de Máncora. En febrero hubo huaicos y bloqueos de la Panamericana en su tramo.",
+   "reports": [
+    {
+     "k": "pr",
+     "t": "Febrero de 2026: bloqueos de la Panamericana Norte en el km 134, en Los Órganos, y en los km 1165 y 1167, en Máncora.",
+     "s": "p21",
+     "when": "feb 2026"
+    }
+   ],
+   "rain": [],
+   "gap": "Si viajas por la Panamericana, revisa SUTRAN antes de salir.",
+   "osmq": "Los Órganos, Talara, Piura, Perú"
   }
  ],
  "otherRegions": [
@@ -1094,6 +1261,31 @@
    "n": "Correo, febrero (huaicos en Máncora)",
    "u": "https://diariocorreo.pe/edicion/piura/lluvias-y-huaicos-colapsan-mancora-panamericana-norte-bloqueada-y-hoteles-afectados-noticia/",
    "t": "Prensa, cita a Sutran"
+  },
+  "mon17": {
+   "n": "Mongabay, 2017 (río Piura y Bajo Piura)",
+   "u": "https://es.mongabay.com/2017/04/emergencia-piura-balance-mes-funesto-norte-del-peru/",
+   "t": "Prensa, antecedente"
+  },
+  "lr19": {
+   "n": "La República, 2019 (siete distritos de Piura)",
+   "u": "https://larepublica.pe/sociedad/2019/12/31/son-siete-los-distritos-afectados-por-lluvias-intensas-en-piura",
+   "t": "Prensa, antecedente"
+  },
+  "inf23": {
+   "n": "Infobae, marzo 2023 (alerta roja del COEN)",
+   "u": "https://www.infobae.com/peru/2023/03/10/ciclon-yaku-13-regiones-en-alerta-roja-por-fuertes-lluvias-informa-el-coen/",
+   "t": "Prensa, cita al COEN, antecedente"
+  },
+  "ec17": {
+   "n": "El Comercio, 2017 (puente aéreo Piura, Chiclayo, Trujillo)",
+   "u": "https://elcomercio.pe/peru/norte-sigue-siendo-golpeado-lluvias-fotos-407231-noticia/",
+   "t": "Prensa, antecedente"
+  },
+  "p21": {
+   "n": "Perú21, febrero 2026 (Máncora y Los Órganos)",
+   "u": "https://peru21.pe/peru/lluvias-y-huaicos-destruyen-emblematico-balneario-de-mancora/",
+   "t": "Prensa, antecedente"
   }
  }
 }
