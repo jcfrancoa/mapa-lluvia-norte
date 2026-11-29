@@ -14,7 +14,7 @@
     au: ["Local, no oficial", "kind"],
     ci: ["Ciudadano, sin verificar", "kind"]
   };
-  var LVL = { red: "Rojo", orange: "Naranja", none: "Sin dato" };
+  var LVL = { red: "Rojo", orange: "Naranja", none: "Sin dato", ok: "Sin alerta" };
 
   var D, MAP, markers = {}, selectedId = null;
   var activeStatus = { A: true, B: true, C: true, D: true };

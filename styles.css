@@ -101,7 +101,7 @@ th{font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--mute
 td.num{font-variant-numeric:tabular-nums;text-align:right;font-weight:600}
 .scroll{overflow-x:auto}
 .lvl{display:inline-block;font-size:12px;font-weight:700;text-transform:uppercase;border-radius:4px;padding:1px 6px;border:1px solid currentColor}
-.lvl.red{color:var(--red)}.lvl.orange{color:var(--orange)}.lvl.none{color:var(--muted)}
+.lvl.red{color:var(--red)}.lvl.orange{color:var(--orange)}.lvl.none{color:var(--muted)}.lvl.ok{color:var(--muted)}
 .urbs{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
 .urbs a{font-size:14px;border:1px solid var(--line);border-radius:6px;padding:2px 8px;text-decoration:none;background:var(--bg)}
 .urbs a.flash{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent)}
