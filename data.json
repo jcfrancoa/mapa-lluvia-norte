@@ -786,7 +786,7 @@
    "reports": [
     {
      "k": "pr",
-     "t": "En 2017 el desborde del río Piura inundó por completo Catacaos y Cura Mori.",
+     "t": "En 2017 el desborde del río Piura inundó Catacaos y Cura Mori (Bajo Piura), Castilla y el centro histórico de la ciudad de Piura.",
      "s": "mon17",
      "when": "2017"
     },
@@ -925,7 +925,7 @@
     {
      "k": "pr",
      "t": "Febrero de 2026: bloqueos de la Panamericana Norte en el km 134, en Los Órganos, y en los km 1165 y 1167, en Máncora.",
-     "s": "p21",
+     "s": "corMan",
      "when": "feb 2026"
     }
    ],
@@ -1388,9 +1388,9 @@
    "t": "Prensa, cita a Sutran"
   },
   "mon17": {
-   "n": "Mongabay, 2017 (río Piura y Bajo Piura)",
-   "u": "https://es.mongabay.com/2017/04/emergencia-piura-balance-mes-funesto-norte-del-peru/",
-   "t": "Prensa, antecedente"
+   "n": "Perú21, 2017 (desborde del río Piura)",
+   "u": "https://peru21.pe/lima/norte-concentra-60-afectados-temporal-74568-noticia/",
+   "t": "Prensa, cita al COEN, antecedente"
   },
   "lr19": {
    "n": "La República, 2019 (siete distritos de Piura)",
@@ -1405,11 +1405,6 @@
   "ec17": {
    "n": "El Comercio, 2017 (puente aéreo Piura, Chiclayo, Trujillo)",
    "u": "https://elcomercio.pe/peru/norte-sigue-siendo-golpeado-lluvias-fotos-407231-noticia/",
-   "t": "Prensa, antecedente"
-  },
-  "p21": {
-   "n": "Perú21, febrero 2026 (Máncora y Los Órganos)",
-   "u": "https://peru21.pe/peru/lluvias-y-huaicos-destruyen-emblematico-balneario-de-mancora/",
    "t": "Prensa, antecedente"
   },
   "etPiura": {
