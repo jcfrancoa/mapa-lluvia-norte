@@ -43,6 +43,15 @@
    "src": [
     "enfen"
    ]
+  },
+  {
+   "level": "orange",
+   "title": "Contexto: El Niño costero sigue en alerta oficial",
+   "body": "ENFEN mantiene el estado de alerta. Según su comunicado N° 20 del 13 de noviembre, citado por prensa, el evento empezó en marzo de 2026, se mantendría con magnitud extraordinaria hasta febrero de 2027 y se debilitaría poco a poco hasta julio de 2027. Eso habla de una temporada larga, no de que cada día vaya a llover como el 26 y 27 de noviembre. La DHN (24 nov) advierte nivel del mar sobre lo normal en el litoral norte y mareas más altas por la luna llena, con riesgo de inundación en playas de poca pendiente.",
+   "src": [
+    "enfen20",
+    "dhn51"
+   ]
   }
  ],
  "regions": [
@@ -1336,6 +1345,16 @@
    "n": "Walac, umbrales del río Piura (Sánchez Cerro)",
    "u": "https://walac.pe/rio-piura-establecen-umbrales-de-caudal-para-activar-alertas-y-restringir-el-transito/",
    "t": "Prensa, cita mesa técnica"
+  },
+  "enfen20": {
+   "n": "Panamericana, comunicado ENFEN N° 20-2026 (13 nov)",
+   "u": "https://panamericana.pe/nacionales/477431-nino-costero-extraordinario-mantendria-inicios-invierno-2027-segun-enfen",
+   "t": "Prensa, cita comunicado oficial ENFEN"
+  },
+  "dhn51": {
+   "n": "DHN, Aviso Especial de Oleaje N° 51-26 (24 nov)",
+   "u": "https://www.dhn.mil.pe/portal/avisos-especiales/5372",
+   "t": "Oficial, Marina de Guerra"
   }
  }
 }
