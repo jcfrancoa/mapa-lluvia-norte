@@ -1,10 +1,10 @@
 {
  "meta": {
-  "updatedLabel": "28 nov 2026, 19:00 (hora de Lima)",
-  "note": "Las fuentes más recientes usadas son de la tarde del 28. Lo posterior no está incluido.",
+  "updatedLabel": "29 nov 2026, 12:30 (hora de Lima)",
+  "note": "Las fuentes más recientes usadas son de la mañana del 29. Lo posterior no está incluido. Algunas cifras vienen de prensa que cita a SENAMHI e INDECI.",
   "headline": [
-   "Aviso rojo de SENAMHI para Piura y Tumbes, con hasta 100 mm de lluvia por día previstos el sábado 28 y el domingo 29.",
-   "INDECI informó unas 2,000 familias afectadas en Piura (cifra del 27 de noviembre).",
+   "Aviso rojo de SENAMHI para Piura y Tumbes. Un nuevo aviso prevé lluvia de moderada a extrema del lunes 30 de noviembre al miércoles 2 de diciembre.",
+   "INDECI informó unas 2,000 familias afectadas en Piura (cifra del 27 de noviembre). No encontré un balance más nuevo.",
    "Un lugar sin reportes no es un lugar seguro: significa sin información."
   ]
  },
@@ -12,19 +12,22 @@
   {
    "level": "red",
    "title": "SENAMHI: aviso rojo para Piura y Tumbes",
-   "body": "Vigente. Las fuentes difieren en cuándo termina: sábado 28, domingo 29 o lunes 30 de noviembre. Confirma en senamhi.gob.pe.",
+   "body": "Vigente. El boletín COEN 331 mantiene nivel rojo para Piura y Tumbes hasta las 13:00 del domingo 29. Las fuentes difieren en cuándo termina el aviso 486: 29 o 30 de noviembre. Confirma en senamhi.gob.pe.",
    "src": [
     "infDren",
     "infLive",
-    "lr28"
+    "lr28",
+    "dsn29"
    ]
   },
   {
    "level": "amber",
-   "title": "Pronóstico inmediato",
-   "body": "Hasta 100 mm de lluvia por día en la costa norte el sábado 28 y el domingo 29, según SENAMHI citado por La República.",
+   "title": "Pronóstico inmediato: otra tanda el lunes 30",
+   "body": "Hasta 100 mm de lluvia por día en la costa norte el sábado 28 y el domingo 29. Un aviso nuevo (490) prevé lluvia de moderada a extrema intensidad del lunes 30 de noviembre al miércoles 2 de diciembre, con descargas eléctricas y ráfagas de hasta 45 km/h. SENAMHI dijo que el fin de semana la lluvia bajaría, pero podría intensificarse al inicio del verano si El Niño se vuelve extraordinario.",
    "src": [
-    "lr28"
+    "lr28",
+    "dsn29",
+    "elc28"
    ]
   },
   {
@@ -256,6 +259,18 @@
      "t": "Nueva lluvia reportada en Sullana el 28 de noviembre. Reporte ciudadano, sin verificar.",
      "s": "infLive",
      "when": "28 nov"
+    },
+    {
+     "k": "of",
+     "t": "COEN, Reporte 1179: inundaciones con daños en viviendas y vías en Los Olivos, Nueve de Octubre y Villa Primavera.",
+     "s": "lg1179",
+     "when": "26 nov"
+    },
+    {
+     "k": "of",
+     "t": "COEN publicó la mañana del 29 un reporte de lluvias intensas en Querecotillo (sin detalle de daños).",
+     "s": "dsn29",
+     "when": "29 nov"
     }
    ],
    "rain": [
@@ -505,11 +520,18 @@
    "lat": -5.089,
    "lon": -81.114,
    "approx": false,
-   "status": "D",
-   "summary": "Dentro de la región con aviso rojo. No encontré reportes puntuales.",
-   "reports": [],
+   "status": "C",
+   "summary": "El COEN publicó la mañana del 29 reportes de lluvias intensas en Paita. No encontré qué daños hubo, así que no puedo decir si hubo o no.",
+   "reports": [
+    {
+     "k": "of",
+     "t": "COEN publicó nuevos reportes de lluvias intensas en Paita (sin detalle de daños).",
+     "s": "dsn29",
+     "when": "29 nov"
+    }
+   ],
    "rain": [],
-   "gap": "Sin información en las fuentes revisadas. No significa que no haya afectación.",
+   "gap": "Sin detalle de daños en las fuentes revisadas. Consulta al COER Piura.",
    "osmq": "Paita, Piura, Perú"
   },
   {
@@ -713,9 +735,15 @@
    "lat": -4.103,
    "lon": -81.045,
    "approx": true,
-   "status": "D",
-   "summary": "No encontré reportes de las lluvias del 26 al 28 de noviembre en Máncora. Eso no significa que esté tranquilo: significa que las fuentes revisadas no dicen nada. Sí hay antecedentes recientes: el 2 de noviembre una lluvia de hora y media inundó calles y activó quebradas, y en febrero hubo huaicos y daños en la Panamericana.",
+   "status": "C",
+   "summary": "No encontré daños en Máncora del 26 al 29 de noviembre. SENAMHI esperaba lluvias en Máncora, Punta Sal y El Alto la noche del 28, sin precisar cuánto. Antecedentes: el 2 de noviembre una lluvia de hora y media inundó calles y activó quebradas, y en febrero hubo huaicos y daños en la Panamericana.",
    "reports": [
+    {
+     "k": "of",
+     "t": "SENAMHI esperaba precipitaciones en Máncora, Punta Sal y El Alto (aviso de muy corto plazo, sin acumulados). Hubo descargas eléctricas en Talara.",
+     "s": "inf29",
+     "when": "28 nov noche"
+    },
     {
      "k": "pr",
      "t": "2 de noviembre: lluvia de fuerte intensidad de cerca de una hora y media inundó calles, entre ellas Buena Vista con Las Américas, frente al estadio municipal.",
@@ -742,7 +770,7 @@
     }
    ],
    "rain": [],
-   "gap": "Sin reportes de Máncora para el 26 al 28 de noviembre. Si estás ahí o tienes familia, mira las quebradas Fernández y Cabo Blanco y consulta a la municipalidad y a INDECI.",
+   "gap": "Sin reportes de daños para el 26 al 29 de noviembre. Si estás ahí o tienes familia, mira las quebradas Fernández y Cabo Blanco y consulta a la municipalidad y a INDECI.",
    "osmq": "Máncora, Talara, Piura, Perú"
   },
   {
@@ -1016,6 +1044,14 @@
    "lvl": "none",
    "w": "Sin dato hoy. Umbrales: amarillo 900, naranja 1,300, rojo 1,900",
    "s": "walac"
+  },
+  {
+   "r": "Alamor",
+   "st": "Alamor (Lancones)",
+   "v": 431.89,
+   "lvl": "red",
+   "w": "28 nov, tarde",
+   "s": "elc28"
   }
  ],
  "rainTable": [
@@ -1210,6 +1246,46 @@
      "k": "of",
      "t": "El MTC reporta 26 puentes en riesgo en el norte.",
      "s": "mtc"
+    },
+    {
+     "h": "15:46",
+     "reg": "Piura",
+     "k": "of",
+     "t": "SENAMHI actualiza: lluvias de moderada a extrema intensidad en Tumbes y Piura el 28 y 29.",
+     "s": "elc28"
+    },
+    {
+     "h": "Tarde",
+     "reg": "Piura",
+     "k": "of",
+     "t": "Río Alamor en umbral rojo (431.89 m³/s). El poblado de Alamor está en la zona de posible afectación.",
+     "s": "elc28"
+    },
+    {
+     "h": "17:00 a 19:00",
+     "reg": "Piura",
+     "k": "of",
+     "t": "Radar: lluvia en Tumbes y Piura, con descargas eléctricas en Talara y Morropón. Se esperan lluvias en Máncora, Punta Sal y El Alto.",
+     "s": "inf29"
+    }
+   ]
+  },
+  {
+   "d": "Domingo 29 de noviembre",
+   "e": [
+    {
+     "h": "Mañana",
+     "reg": "Piura",
+     "k": "of",
+     "t": "COEN publica nuevos reportes de lluvias intensas en Paita y Querecotillo. Las fuentes que encontré no dicen qué daños hubo.",
+     "s": "dsn29"
+    },
+    {
+     "h": "Hasta 13:00",
+     "reg": "Piura",
+     "k": "of",
+     "t": "Boletín COEN 331: nivel rojo para Piura y Tumbes por precipitaciones extremas e inundaciones.",
+     "s": "dsn29"
     }
    ]
   }
@@ -1355,6 +1431,26 @@
    "n": "DHN, Aviso Especial de Oleaje N° 51-26 (24 nov)",
    "u": "https://www.dhn.mil.pe/portal/avisos-especiales/5372",
    "t": "Oficial, Marina de Guerra"
+  },
+  "inf29": {
+   "n": "Infobae, 28 de noviembre noche (vigilancia del norte)",
+   "u": "https://www.infobae.com/peru/2026/11/29/lluvias-en-el-norte-del-peru-seguiran-bajo-vigilancia-por-descargas-electricas-y-rafagas-de-viento/",
+   "t": "Prensa, cita a SENAMHI"
+  },
+  "dsn29": {
+   "n": "DSN, 29 de noviembre (clima hoy)",
+   "u": "https://dsn.pe/clima-hoy-en-peru-29-de-noviembre-alerta-roja-por-lluvias-extremas-inundaciones-y-calor-de-hasta-37-c/",
+   "t": "Prensa, cita boletín COEN 331 y aviso SENAMHI"
+  },
+  "elc28": {
+   "n": "El Comercio, en vivo 28 de noviembre",
+   "u": "https://elcomercio.pe/peru/lluvias-en-piura-y-regiones-del-peru-por-el-nino-en-vivo-hoy-oleaje-anomalo-inundaciones-huaicos-y-pronostico-de-senamhi-lbposting-noticia/",
+   "t": "Prensa, cita SENAMHI e INDECI"
+  },
+  "lg1179": {
+   "n": "Lima Gris, reporte COEN 1179 (Sullana)",
+   "u": "https://limagris.com/piura-bajo-el-agua-intensas-lluvias-inundan-calles-y-dejan-viviendas-afectadas-en-el-norte-del-pais/",
+   "t": "Prensa, cita COEN Reporte Preliminar 1179"
   }
  }
 }
