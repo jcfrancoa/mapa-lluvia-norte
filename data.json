@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updatedLabel": "30 nov 2026, 12:00 (hora de Lima)",
-    "note": "Lo más reciente que encontré es de media mañana del 30 de noviembre (hasta cerca de las 11:00). No encontré balances nuevos de la tarde ni cifras nuevas de familias afectadas. Algunas cifras vienen de prensa que cita a SENAMHI e INDECI.",
+    "updatedLabel": "30 nov 2026, 14:30 (hora de Lima)",
+    "note": "Lo más reciente que encontré es de principios de la tarde del 30 de noviembre. Algunas fuentes no muestran la hora o la zona horaria. No hay un balance nuevo de familias afectadas. Algunas cifras vienen de prensa que cita a SENAMHI e INDECI.",
     "headline": [
       "Sigue el aviso rojo de SENAMHI. El aviso 490 prevé lluvia de moderada a extrema del lunes 30 de noviembre al miércoles 2 de diciembre en Piura y Tumbes. Las fuentes difieren en cuánta: 5 a 70, 10 a 100 o 5 a 100 mm por día.",
       "INDECI sigue informando unas 2,000 familias afectadas en Piura. En Tumbes, 324 personas damnificadas y 625 afectadas, según prensa que cita a INDECI. No encontré un balance más nuevo.",
@@ -12,11 +12,12 @@
     {
       "level": "red",
       "title": "SENAMHI: aviso 490, alerta roja hasta el 2 de diciembre",
-      "body": "Lluvia de moderada a extrema intensidad en Piura y Tumbes del lunes 30 de noviembre al miércoles 2 de diciembre, con descargas eléctricas y ráfagas cercanas a 45 km/h. Las cifras varían según la fuente: la Dirección Zonal 1 de SENAMHI cita de 5 a 70 mm por día, Radio Nacional de 10 a 100 y Infobae de 5 a 100. Un pronóstico aparte, válido de las 13:00 del 30 a las 13:00 del 1 de diciembre, incluye también Lambayeque y Cajamarca. Confirma en senamhi.gob.pe.",
+      "body": "Lluvia de moderada a extrema intensidad en Piura y Tumbes del lunes 30 de noviembre al miércoles 2 de diciembre, con descargas eléctricas y ráfagas cercanas a 45 km/h. Las cifras varían según la fuente: la Dirección Zonal 1 de SENAMHI cita de 5 a 70 mm por día, Radio Nacional de 10 a 100, Infobae de 5 a 100 y El Desconcierto, citando al COEN, de 50 a 100 mm en Tumbes y la costa interior de Piura. Un pronóstico aparte, válido de las 13:00 del 30 a las 13:00 del 1 de diciembre, incluye también Lambayeque y Cajamarca. Confirma en senamhi.gob.pe.",
       "src": [
         "rn30",
         "erp30",
-        "inf30"
+        "inf30",
+        "desc30"
       ]
     },
     {
@@ -26,6 +27,15 @@
       "src": [
         "inf30",
         "dsn29"
+      ]
+    },
+    {
+      "level": "amber",
+      "title": "INDECI: 686 distritos con riesgo de huaicos y deslizamientos",
+      "body": "Del 30 de noviembre al 2 de diciembre, 331 distritos con riesgo muy alto y 355 con riesgo alto en la costa norte y la sierra. INDECI pide despejar las rutas de evacuación. Piura tiene 25 distritos con riesgo muy alto.",
+      "src": [
+        "lr30",
+        "elc30"
       ]
     },
     {
@@ -199,6 +209,18 @@
           "t": "Río Chira en Puente Simón Rodríguez: 1,075.25 m³/s a las 03:00 del 30 nov, umbral naranja.",
           "s": "inf30",
           "when": "30 nov, 03:00"
+        },
+        {
+          "k": "of",
+          "t": "Según el COEN, hubo daños en viviendas, nueve centros educativos, locales públicos y vías en Ignacio Merino, Los Algarrobos y Bello Horizonte. Se cortó la luz a 17,500 usuarios por la interrupción preventiva de dos alimentadores. La fuente no precisa la fecha, pero habla del episodio que empezó el jueves 26.",
+          "s": "desc30",
+          "when": "episodio del 26 nov"
+        },
+        {
+          "k": "pr",
+          "t": "Un titular de La República del 28 de noviembre dice que la emergencia ya cobró una vida. Otro titular de El Comercio habla de una mujer mayor fallecida en Ignacio Merino. No encontré una confirmación oficial ni el texto de esas notas.",
+          "s": "lr30,elc30",
+          "when": "28 al 30 nov, sin confirmar"
         }
       ],
       "rain": [
@@ -287,6 +309,12 @@
           "t": "COEN publicó la mañana del 29 un reporte de lluvias intensas en Querecotillo (sin detalle de daños).",
           "s": "dsn29",
           "when": "29 nov"
+        },
+        {
+          "k": "pr",
+          "t": "INDECI, la Fundación Romero y el Ejército distribuyen alimentos a la población afectada en Villa Primavera. La fuente no precisa el día.",
+          "s": "elc30",
+          "when": "29 o 30 nov"
         }
       ],
       "rain": [
@@ -404,6 +432,12 @@
           "t": "COEN: la activación de la quebrada Miraflores dañó viviendas en Tambo Grande y dejó sin acceso a Sestiadero y Tinajones.",
           "s": "rpp",
           "when": "27 nov"
+        },
+        {
+          "k": "pr",
+          "t": "Nueva lluvia fuerte desde la tarde del 29 de noviembre con nuevas inundaciones en varios sectores. La fuente no nombra los sectores ni da cifras de daños.",
+          "s": "rpp30",
+          "when": "29 nov, 19:55"
         }
       ],
       "rain": [],
@@ -1404,6 +1438,27 @@
           "k": "of",
           "t": "INDECI: 324 personas damnificadas y 625 afectadas en Tumbes, según prensa que cita sus reportes.",
           "s": "inf30papa"
+        },
+        {
+          "h": "09:35",
+          "reg": "Piura",
+          "k": "of",
+          "t": "INDECI advierte 686 distritos expuestos a huaicos y deslizamientos hasta el 2 de diciembre: 331 con riesgo muy alto y 355 con riesgo alto.",
+          "s": "lr30"
+        },
+        {
+          "h": "Mañana",
+          "reg": "Piura",
+          "k": "pr",
+          "t": "La segunda etapa de Ignacio Merino sigue inundada, aunque el alcalde anunció el desagüe de las zonas afectadas.",
+          "s": "lr30"
+        },
+        {
+          "h": "Mañana",
+          "reg": "Piura",
+          "k": "au",
+          "t": "El ministro Marco Vinelli reconoce que el sistema de evacuación del agua se vio desbordado por la lluvia.",
+          "s": "lr30"
         }
       ]
     }
@@ -1599,6 +1654,26 @@
       "n": "Infobae, 30 de noviembre (balance Piura y Tumbes)",
       "u": "https://www.infobae.com/peru/2026/11/30/el-papa-leon-xiv-expresa-solidaridad-con-las-familias-afectadas-por-las-inundaciones-en-el-norte-de-peru/",
       "t": "Prensa, cita a INDECI"
+    },
+    "rpp30": {
+      "n": "RPP, 29 de noviembre noche (Tambogrande)",
+      "u": "https://rpp.pe/peru/piura/piura-sectores-de-tambogrande-resultaron-inundados-tras-nueva-lluvia-de-fuerte-intensidad-noticia-1720438",
+      "t": "Prensa"
+    },
+    "lr30": {
+      "n": "La República, 30 de noviembre (en vivo)",
+      "u": "https://larepublica.pe/sociedad/2026/11/30/lluvias-intensas-en-peru-en-vivo-ultimos-reportes-pronosticos-del-senamhi-y-zonas-afectadas-por-fenomeno-el-nino-1048200",
+      "t": "Prensa, cita a INDECI y SENAMHI"
+    },
+    "desc30": {
+      "n": "El Desconcierto (Chile), 30 de noviembre, cita al COEN",
+      "u": "https://eldesconcierto.cl/mundo/el-nino-golpea-fuerza-peru-y-causa-severas-inundaciones-zonas-piura-y-tumbes-lluvias-n5464507",
+      "t": "Prensa extranjera, cita a COEN"
+    },
+    "elc30": {
+      "n": "El Comercio, en vivo (29 y 30 de noviembre)",
+      "u": "https://elcomercio.pe/peru/lluvia-en-peru-en-vivo-hoy-fenomeno-de-el-nino-oleajes-anomalos-inundaciones-y-pronosticos-del-senamhi-piura-tumbes-crecida-de-rios-quebradas-activadas-danos-en-viviendas-coen-lbposting-noticia/",
+      "t": "Prensa, cita a SENAMHI"
     }
   }
 }

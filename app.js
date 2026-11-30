@@ -417,7 +417,6 @@
     renderSearch();
     select("piura", false);
     initShare();
-    initForm();
   }).catch(function (e) {
     document.querySelector(".wrap").insertAdjacentHTML("afterbegin", '<div class="notice">No pude cargar los datos (' + esc(e.message) + "). Si abriste el archivo directo desde tu computadora, usa un servidor local o la dirección publicada.</div>");
   });
