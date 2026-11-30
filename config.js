@@ -11,8 +11,8 @@ window.CONFIG = {
     tipo: "entry.183788133",
     nivel: "entry.1487900831",
     hora: "entry.230509819",
-    detalle: "entry.1848705395",
-    enlace: ""
+    detalle: "entry.1945487223",
+    enlace: "entry.1848705395"
   },
 
   /* Mapa base. Con mucho tráfico cambia a un proveedor con plan propio
