@@ -30,12 +30,26 @@ Niveles de evidencia (`status`):
 
 Regla de oro: si una cifra no coincide entre fuentes, se muestran las dos con su fuente. No se promedia ni se elige una.
 
-## Recibir reportes ciudadanos
+## Recibir reportes ciudadanos (sin dar tu teléfono)
 
-1. Abre `config.js` y escribe el número de WhatsApp que recibirá los reportes en `WHATSAPP_NUMBER`, en formato internacional sin `+` ni espacios. Ejemplo: `"51999999999"`. Conviene un número dedicado, no tu número personal.
-2. Los reportes llegan por WhatsApp como mensajes de texto con el mismo formato. Nadie los ve hasta que los revises.
-3. Para publicar uno, agrégalo a `reportes` en `data.json` con `text`, y `lat` y `lon` si quieres que aparezca en el mapa. Solo después de confirmarlo con una segunda fuente independiente o una entidad oficial.
-4. Nunca publiques nombres, teléfonos ni direcciones de casas.
+Los reportes se guardan en un Formulario de Google y llegan a una hoja de cálculo. Quien reporta no ve tu teléfono ni tu correo, y tú no recibes el suyo.
+
+1. En forms.google.com crea un formulario con estas 7 preguntas, en este orden. En las de lista, escribe las opciones exactamente igual que en el sitio.
+   - Urbanización o calle (respuesta corta)
+   - Distrito (respuesta corta)
+   - Qué ves (lista: Calle inundada, Río o quebrada creciendo, Casa con agua adentro, Vía bloqueada, Sin luz o sin agua, Otro)
+   - Altura aproximada del agua (lista: No aplica, Hasta el tobillo, Hasta la rodilla, Hasta la cintura, Más arriba)
+   - Hora aproximada (respuesta corta)
+   - Detalle (párrafo)
+   - Enlace a foto o video (respuesta corta)
+2. En Configuración del formulario, deja desactivado "Recopilar direcciones de correo" y no exijas iniciar sesión. En Respuestas, vincula una hoja de cálculo.
+3. Obtén la dirección de envío: menú de tres puntos, "Obtener enlace prellenado", llena cada pregunta con una palabra de prueba y copia el enlace. Cambia el final `viewform?...` por `formResponse` y pégalo en `FORM_ACTION` de `config.js`.
+4. En ese mismo enlace prellenado verás un código `entry.123456789` junto a cada palabra de prueba. Pégalo en `FORM_FIELDS` según la pregunta.
+5. Publica los cambios. Prueba enviando un reporte desde el sitio y revisa que aparezca en la hoja.
+6. Los reportes llegan como texto y nadie los ve hasta que los revises. Para publicar uno, agrégalo a `reportes` en `data.json` con `text`, y `lat` y `lon` si quieres que aparezca en el mapa. Solo después de confirmarlo con una segunda fuente independiente o una entidad oficial.
+7. Nunca publiques nombres, teléfonos ni direcciones de casas.
+
+Límites: Google Forms no avisa si un envío falló, y el sitio no puede leer la respuesta. Por eso el mensaje de "Recibido" confirma que se envió, no que llegó. El campo oculto del formulario frena bots simples, pero no es un filtro de spam completo.
 
 ## Mapa base
 

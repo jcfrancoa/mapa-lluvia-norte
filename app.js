@@ -369,31 +369,36 @@
     function v(id) { return $(id).value.trim(); }
     return "REPORTE CIUDADANO (sin verificar)\n" +
       "Lugar: " + v("f-lugar") + "\nDistrito: " + v("f-dist") + "\nQué veo: " + v("f-tipo") + "\nAltura del agua: " + v("f-nivel") +
-      "\nHora aproximada: " + v("f-hora") + "\nDetalle: " + v("f-det") + "\n(Adjunto foto o video con su hora en este chat)";
+      "\nHora aproximada: " + v("f-hora") + "\nDetalle: " + v("f-det") + "\nEnlace: " + v("f-link");
   }
   function initForm() {
-    var number = (CFG.WHATSAPP_NUMBER || "").replace(/\D/g, "");
-    var wa = $("f-wa");
-    function refresh() {
-      wa.href = number ? "https://wa.me/" + number + "?text=" + encodeURIComponent(reportText()) : "#";
-    }
-    Array.prototype.forEach.call($("form").elements, function (e) { e.addEventListener("input", refresh); });
-    refresh();
+    var action = (CFG.FORM_ACTION || "").trim();
+    var map = CFG.FORM_FIELDS || {};
+    var ids = { lugar: "f-lugar", distrito: "f-dist", tipo: "f-tipo", nivel: "f-nivel", hora: "f-hora", detalle: "f-det", enlace: "f-link" };
+    var msg = $("f-msg"), sent = false;
     function valid() {
-      if (!$("f-lugar").value.trim() || !$("f-dist").value.trim()) { $("f-msg").textContent = "Completa el lugar y el distrito para que se pueda revisar."; return false; }
+      if (!$("f-lugar").value.trim() || !$("f-dist").value.trim()) { msg.textContent = "Completa el lugar y el distrito para que se pueda revisar."; return false; }
       return true;
     }
-    wa.addEventListener("click", function (e) {
-      if (!valid()) { e.preventDefault(); return; }
-      if (!number) { e.preventDefault(); $("f-msg").textContent = "Todavía no hay un número de WhatsApp configurado para recibir reportes. Copia el mensaje y envíalo a quien lo coordine."; return; }
-      $("f-msg").textContent = "Se abrirá WhatsApp con el mensaje listo. Adjunta tu foto o video antes de enviar.";
-    });
     $("f-copy").addEventListener("click", function () {
       if (!valid()) return;
-      try { navigator.clipboard.writeText(reportText()).then(function () { $("f-msg").textContent = "Mensaje copiado."; }, function () { $("f-msg").textContent = "No pude copiar."; }); }
-      catch (e) { $("f-msg").textContent = "No pude copiar en este navegador."; }
+      try { navigator.clipboard.writeText(reportText()).then(function () { msg.textContent = "Mensaje copiado."; }, function () { msg.textContent = "No pude copiar."; }); }
+      catch (e) { msg.textContent = "No pude copiar en este navegador."; }
     });
-    $("form").addEventListener("submit", function (e) { e.preventDefault(); });
+    $("form").addEventListener("submit", function (e) {
+      e.preventDefault();
+      if (!valid()) return;
+      if ($("f-web").value) { msg.textContent = "Gracias."; return; }
+      if (!action) { msg.textContent = "El envío todavía no está activado en este sitio. Puedes copiar el mensaje."; return; }
+      if (sent) { msg.textContent = "Ya enviaste este reporte. Recarga la página si quieres enviar otro."; return; }
+      var body = new URLSearchParams();
+      Object.keys(ids).forEach(function (k) { if (map[k]) body.append(map[k], $(ids[k]).value.trim()); });
+      $("f-send").disabled = true;
+      msg.textContent = "Enviando...";
+      fetch(action, { method: "POST", mode: "no-cors", headers: { "Content-Type": "application/x-www-form-urlencoded" }, body: body.toString() })
+        .then(function () { sent = true; msg.textContent = "Recibido. Queda como sin verificar y no aparece en el mapa hasta que se revise."; })
+        .catch(function () { $("f-send").disabled = false; msg.textContent = "No se pudo enviar. Revisa tu conexión o copia el mensaje."; });
+    });
   }
 
   load().then(function (d) {

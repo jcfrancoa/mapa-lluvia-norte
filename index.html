@@ -106,8 +106,10 @@
           <select id="f-nivel"><option>No aplica</option><option>Hasta el tobillo</option><option>Hasta la rodilla</option><option>Hasta la cintura</option><option>Más arriba</option></select></div>
         <div class="field"><label for="f-hora">Hora aproximada</label><input id="f-hora" placeholder="Ejemplo: hoy 18:30"></div>
         <div class="field"><label for="f-det">Detalle</label><textarea id="f-det" rows="3" placeholder="Qué pasa y desde cuándo"></textarea></div>
+        <div class="field"><label for="f-link">Enlace a tu foto o video (opcional)</label><input id="f-link" type="url" placeholder="Ejemplo: enlace de Google Fotos o Drive con la hora visible"></div>
+        <div class="field" style="position:absolute;left:-9999px" aria-hidden="true"><label for="f-web">No llenar</label><input id="f-web" tabindex="-1" autocomplete="off"></div>
         <div class="sharebtns">
-          <a class="btn" id="f-wa" href="#" target="_blank" rel="noopener">Enviar por WhatsApp</a>
+          <button class="btn" id="f-send" type="submit">Enviar reporte</button>
           <button class="btn ghost" id="f-copy" type="button">Copiar mensaje</button>
         </div>
         <p class="src" id="f-msg" role="status"></p>
@@ -121,7 +123,7 @@
         <li>Sube de nivel solo si lo confirma una segunda fuente independiente o una entidad oficial.</li>
         <li>Nunca se publican nombres, teléfonos ni direcciones de casas.</li>
       </ol>
-      <p class="src">Adjunta tu foto o video en el mismo chat de WhatsApp, con la hora a la que lo tomaste. Si estás en peligro, llama primero a emergencias: INDECI 115, Bomberos 116, Policía 105.</p>
+      <p class="src">Pon el enlace de tu foto o video, con la hora a la que lo tomaste. No pedimos tu nombre ni tu teléfono. Si estás en peligro, llama primero a emergencias: INDECI 115, Bomberos 116, Policía 105.</p>
       <h3 style="margin-top:14px">Reportes revisados</h3>
       <div id="reportes"></div>
     </div>

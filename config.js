@@ -1,9 +1,19 @@
 /* Ajustes del sitio. Edita este archivo, no el código. */
 window.CONFIG = {
-  /* Número de WhatsApp que recibe los reportes ciudadanos.
-     Formato internacional, sin +, sin espacios. Ejemplo: "51999999999".
-     Si queda vacío, el formulario solo permite copiar el mensaje. */
-  WHATSAPP_NUMBER: "",
+  /* Recepción de reportes ciudadanos con un Formulario de Google.
+     No expone ningún teléfono. Pasos en README.md.
+     FORM_ACTION: la dirección que termina en /formResponse.
+     FORM_FIELDS: el código entry.XXXX de cada pregunta. */
+  FORM_ACTION: "",
+  FORM_FIELDS: {
+    lugar: "",
+    distrito: "",
+    tipo: "",
+    nivel: "",
+    hora: "",
+    detalle: "",
+    enlace: ""
+  },
 
   /* Mapa base. Con mucho tráfico cambia a un proveedor con plan propio
      (por ejemplo MapTiler o Stadia) y actualiza TILE_ATTRIB. */
