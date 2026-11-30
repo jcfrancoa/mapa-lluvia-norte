@@ -1,10 +1,10 @@
 {
  "meta": {
-  "updatedLabel": "29 nov 2026, 12:30 (hora de Lima)",
-  "note": "Las fuentes más recientes usadas son de la mañana del 29. Lo posterior no está incluido. Algunas cifras vienen de prensa que cita a SENAMHI e INDECI.",
+  "updatedLabel": "29 nov 2026, 22:00 (hora de Lima)",
+  "note": "Lo más reciente que encontré es del mediodía del 29. No hay información de la tarde ni de la noche, y los números pueden haber cambiado. Algunas cifras vienen de prensa que cita a SENAMHI e INDECI.",
   "headline": [
    "Aviso rojo de SENAMHI para Piura y Tumbes. Un nuevo aviso prevé lluvia de moderada a extrema del lunes 30 de noviembre al miércoles 2 de diciembre.",
-   "INDECI informó unas 2,000 familias afectadas en Piura (cifra del 27 de noviembre). No encontré un balance más nuevo.",
+   "INDECI informó unas 2,000 familias afectadas en Piura (27 nov). EFE repitió la cifra el 29. No encontré un balance más nuevo.",
    "Un lugar sin reportes no es un lugar seguro: significa sin información."
   ]
  },
@@ -183,6 +183,12 @@
      "t": "Abraham Levy, meteorólogo, habló de la mayor tormenta desde 2017. Es su valoración, no una cifra oficial.",
      "s": "inf27",
      "when": "27 nov"
+    },
+    {
+     "k": "of",
+     "t": "Albergue Los Algarrobos habilitado por la Municipalidad y el INDECI para familias que dejaron sus viviendas por aniegos y colapso de desagües.",
+     "s": "inf28live,uy29",
+     "when": "28 y 29 nov"
     }
    ],
    "rain": [
@@ -1286,6 +1292,27 @@
      "k": "of",
      "t": "Boletín COEN 331: nivel rojo para Piura y Tumbes por precipitaciones extremas e inundaciones.",
      "s": "dsn29"
+    },
+    {
+     "h": "Mediodía",
+     "reg": "Piura",
+     "k": "of",
+     "t": "La Municipalidad de Piura y el INDECI habilitan el albergue Los Algarrobos, con espacio para más de 30 familias que dejaron sus casas. Las familias llegan por derivación de INDECI o por su cuenta.",
+     "s": "inf28live,uy29"
+    },
+    {
+     "h": "Mediodía",
+     "reg": "Piura",
+     "k": "au",
+     "t": "El alcalde de Piura reconoce deficiencias en el sistema de drenaje.",
+     "s": "uy29"
+    },
+    {
+     "h": "Mañana",
+     "reg": "Piura",
+     "k": "pr",
+     "t": "Miles de familias siguen más de 48 horas bajo el agua, según La Noticia. El jefe de INDECI dijo que cayó el equivalente a dos años de lluvia de una temporada normal. Hubo una nueva lluvia la noche del viernes.",
+     "s": "lanoticia"
     }
    ]
   }
@@ -1446,6 +1473,21 @@
    "n": "Lima Gris, reporte COEN 1179 (Sullana)",
    "u": "https://limagris.com/piura-bajo-el-agua-intensas-lluvias-inundan-calles-y-dejan-viviendas-afectadas-en-el-norte-del-pais/",
    "t": "Prensa, cita COEN Reporte Preliminar 1179"
+  },
+  "inf28live": {
+   "n": "Infobae, 28 de noviembre (en vivo, albergue y rescates)",
+   "u": "https://www.infobae.com/peru/2026/11/28/emergencia-por-lluvias-extremas-en-vivo-nuevas-precipitaciones-azotan-piura-y-tumbes-y-senamhi-recomienda-evitar-acercarse-a-las-riberas-en-estas-zonas/",
+   "t": "Prensa, cita a INDECI y Municipalidad de Piura"
+  },
+  "lanoticia": {
+   "n": "Diario La Noticia, 29 de noviembre (familias bajo el agua)",
+   "u": "https://lanoticia.com.pe/miles-de-familias-continuan-bajo-el-agua-en-piura-y-lluvias-no-paran/",
+   "t": "Prensa, cita al jefe de INDECI"
+  },
+  "uy29": {
+   "n": "Uruguay al Día, 29 de noviembre 12:08 (refugio en Piura)",
+   "u": "https://uruguayaldia.com.uy/piura-abre-refugio-para-familias-afectadas-por-lluvias-intensas-y-confirma-deficiencias-en-el-sistema-de-drenaje/",
+   "t": "Agregador, cita al alcalde de Piura"
   }
  }
 }
