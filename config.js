@@ -4,14 +4,14 @@ window.CONFIG = {
      No expone ningún teléfono. Pasos en README.md.
      FORM_ACTION: la dirección que termina en /formResponse.
      FORM_FIELDS: el código entry.XXXX de cada pregunta. */
-  FORM_ACTION: "",
+  FORM_ACTION: "https://docs.google.com/forms/d/e/1FAIpQLSeaT9crm1tMiduP4_XsC3Iqxyfm3aul4d8UOzHJQyxCOE-wEQ/formResponse",
   FORM_FIELDS: {
-    lugar: "",
-    distrito: "",
-    tipo: "",
-    nivel: "",
-    hora: "",
-    detalle: "",
+    lugar: "entry.1814421143",
+    distrito: "entry.371495833",
+    tipo: "entry.183788133",
+    nivel: "entry.1487900831",
+    hora: "entry.230509819",
+    detalle: "entry.1848705395",
     enlace: ""
   },
 
