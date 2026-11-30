@@ -391,14 +391,20 @@
       if ($("f-web").value) { msg.textContent = "Gracias."; return; }
       if (!action) { msg.textContent = "El envío todavía no está activado en este sitio. Puedes copiar el mensaje."; return; }
       if (sent) { msg.textContent = "Ya enviaste este reporte. Recarga la página si quieres enviar otro."; return; }
-      var body = new URLSearchParams();
-      Object.keys(ids).forEach(function (k) { if (map[k]) body.append(map[k], $(ids[k]).value.trim()); });
-      body.append("fvv", "1"); body.append("pageHistory", "0");
       $("f-send").disabled = true;
       msg.textContent = "Enviando...";
-      fetch(action, { method: "POST", mode: "no-cors", headers: { "Content-Type": "application/x-www-form-urlencoded" }, body: body.toString() })
-        .then(function () { sent = true; msg.textContent = "Recibido. Queda como sin verificar y no aparece en el mapa hasta que se revise."; })
-        .catch(function () { $("f-send").disabled = false; msg.textContent = "No se pudo enviar. Revisa tu conexión o copia el mensaje."; });
+      var fr = document.getElementById("f-frame");
+      if (!fr) { fr = document.createElement("iframe"); fr.id = "f-frame"; fr.name = "f-frame"; fr.style.display = "none"; fr.title = "envio"; document.body.appendChild(fr); }
+      var hf = document.createElement("form");
+      hf.method = "POST"; hf.action = action; hf.target = "f-frame"; hf.acceptCharset = "UTF-8"; hf.style.display = "none";
+      function add(n, v) { var i = document.createElement("input"); i.type = "hidden"; i.name = n; i.value = v; hf.appendChild(i); }
+      Object.keys(ids).forEach(function (k) { if (map[k]) add(map[k], $(ids[k]).value.trim()); });
+      add("fvv", "1"); add("pageHistory", "0"); add("submit", "Submit");
+      document.body.appendChild(hf);
+      var done = false;
+      fr.onload = function () { if (done) return; done = true; sent = true; msg.textContent = "Enviado. Queda como sin verificar y no aparece en el mapa hasta que se revise."; };
+      hf.submit();
+      setTimeout(function () { if (!done) { done = true; sent = true; msg.textContent = "Enviado. Queda como sin verificar y no aparece en el mapa hasta que se revise."; } hf.remove(); }, 4000);
     });
   }
 
