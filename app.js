@@ -393,6 +393,7 @@
       if (sent) { msg.textContent = "Ya enviaste este reporte. Recarga la página si quieres enviar otro."; return; }
       var body = new URLSearchParams();
       Object.keys(ids).forEach(function (k) { if (map[k]) body.append(map[k], $(ids[k]).value.trim()); });
+      body.append("fvv", "1"); body.append("pageHistory", "0");
       $("f-send").disabled = true;
       msg.textContent = "Enviando...";
       fetch(action, { method: "POST", mode: "no-cors", headers: { "Content-Type": "application/x-www-form-urlencoded" }, body: body.toString() })
