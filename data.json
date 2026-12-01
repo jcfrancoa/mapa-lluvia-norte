@@ -1,10 +1,10 @@
 {
   "meta": {
-    "updatedLabel": "30 nov 2026, 14:30 (hora de Lima)",
-    "note": "Lo más reciente que encontré es de principios de la tarde del 30 de noviembre. Algunas fuentes no muestran la hora o la zona horaria. No hay un balance nuevo de familias afectadas. Algunas cifras vienen de prensa que cita a SENAMHI e INDECI.",
+    "updatedLabel": "1 dic 2026, 08:30 (hora de Lima)",
+    "note": "Lo más reciente que encontré es del lunes 30 de noviembre por la tarde. No encontré reportes de la noche del 30 ni de la mañana del 1 de diciembre, así que las cifras pueden haber cambiado. Algunas cifras vienen de prensa que cita a SENAMHI e INDECI.",
     "headline": [
-      "Sigue el aviso rojo de SENAMHI. El aviso 490 prevé lluvia de moderada a extrema del lunes 30 de noviembre al miércoles 2 de diciembre en Piura y Tumbes. Las fuentes difieren en cuánta: 5 a 70, 10 a 100 o 5 a 100 mm por día.",
-      "INDECI sigue informando unas 2,000 familias afectadas en Piura. En Tumbes, 324 personas damnificadas y 625 afectadas, según prensa que cita a INDECI. No encontré un balance más nuevo.",
+      "Sigue el aviso rojo 490 de SENAMHI para Piura y Tumbes, vigente hasta el miércoles 2 de diciembre. Abarca 21 departamentos y las fuentes difieren en cuánta lluvia: entre 5 y 100 mm por día.",
+      "INDECI sigue informando unas 2,000 familias afectadas en Piura y, en Tumbes, 324 personas damnificadas y 625 afectadas. No encontré un balance más nuevo.",
       "Un lugar sin reportes no es un lugar seguro: significa sin información."
     ]
   },
@@ -12,12 +12,13 @@
     {
       "level": "red",
       "title": "SENAMHI: aviso 490, alerta roja hasta el 2 de diciembre",
-      "body": "Lluvia de moderada a extrema intensidad en Piura y Tumbes del lunes 30 de noviembre al miércoles 2 de diciembre, con descargas eléctricas y ráfagas cercanas a 45 km/h. Las cifras varían según la fuente: la Dirección Zonal 1 de SENAMHI cita de 5 a 70 mm por día, Radio Nacional de 10 a 100, Infobae de 5 a 100 y El Desconcierto, citando al COEN, de 50 a 100 mm en Tumbes y la costa interior de Piura. Un pronóstico aparte, válido de las 13:00 del 30 a las 13:00 del 1 de diciembre, incluye también Lambayeque y Cajamarca. Confirma en senamhi.gob.pe.",
+      "body": "Lluvia de moderada a extrema intensidad en Piura y Tumbes del lunes 30 de noviembre al miércoles 2 de diciembre, con descargas eléctricas y ráfagas cercanas a 45 km/h. Las cifras varían según la fuente: la Dirección Zonal 1 de SENAMHI cita de 5 a 70 mm por día, Radio Nacional de 10 a 100, Infobae de 5 a 100 y El Desconcierto, citando al COEN, de 50 a 100 mm en Tumbes y la costa interior de Piura. Un pronóstico aparte, válido de las 13:00 del 30 a las 13:00 del 1 de diciembre, incluye también Lambayeque y Cajamarca. El aviso abarca 21 departamentos de la costa y la sierra. Confirma en senamhi.gob.pe.",
       "src": [
         "rn30",
         "erp30",
         "inf30",
-        "desc30"
+        "desc30",
+        "gest30"
       ]
     },
     {
@@ -221,6 +222,12 @@
           "t": "Un titular de La República del 28 de noviembre dice que la emergencia ya cobró una vida. Otro titular de El Comercio habla de una mujer mayor fallecida en Ignacio Merino. No encontré una confirmación oficial ni el texto de esas notas.",
           "s": "lr30,elc30",
           "when": "28 al 30 nov, sin confirmar"
+        },
+        {
+          "k": "pr",
+          "t": "El agua apagó el sistema de drenaje SARE en Ignacio Merino. Faltó combustible en algunos puntos de bombeo y se desplegó una cisterna. También hay inundaciones en el asentamiento El Indio.",
+          "s": "gest30",
+          "when": "30 nov, 06:40"
         }
       ],
       "rain": [
@@ -1459,6 +1466,20 @@
           "k": "au",
           "t": "El ministro Marco Vinelli reconoce que el sistema de evacuación del agua se vio desbordado por la lluvia.",
           "s": "lr30"
+        },
+        {
+          "h": "06:40",
+          "reg": "Piura",
+          "k": "au",
+          "t": "El ministro Marco Vinelli llega a Piura y dice que van a venir más lluvias. Cuenta que el jueves cayeron unos 160 mm en poco tiempo, con cerca de 50 mm en 45 minutos.",
+          "s": "gest30"
+        },
+        {
+          "h": "06:40",
+          "reg": "Piura",
+          "k": "pr",
+          "t": "El agua apagó el sistema de drenaje SARE en Ignacio Merino. Faltó combustible en algunos puntos de bombeo y se envió una cisterna.",
+          "s": "gest30"
         }
       ]
     }
@@ -1673,6 +1694,11 @@
     "elc30": {
       "n": "El Comercio, en vivo (29 y 30 de noviembre)",
       "u": "https://elcomercio.pe/peru/lluvia-en-peru-en-vivo-hoy-fenomeno-de-el-nino-oleajes-anomalos-inundaciones-y-pronosticos-del-senamhi-piura-tumbes-crecida-de-rios-quebradas-activadas-danos-en-viviendas-coen-lbposting-noticia/",
+      "t": "Prensa, cita a SENAMHI"
+    },
+    "gest30": {
+      "n": "Gestión, 30 de noviembre 06:40 (aviso 490)",
+      "u": "https://gestion.pe/peru/lluvias-de-moderada-a-extrema-intensidad-continuaran-hasta-el-2-de-diciembre-noticia/",
       "t": "Prensa, cita a SENAMHI"
     }
   }
