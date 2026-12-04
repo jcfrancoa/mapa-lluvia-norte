@@ -1,59 +1,42 @@
 {
   "meta": {
-    "updatedLabel": "1 dic 2026, 08:30 (hora de Lima)",
-    "note": "Lo más reciente que encontré es del lunes 30 de noviembre por la tarde. No encontré reportes de la noche del 30 ni de la mañana del 1 de diciembre, así que las cifras pueden haber cambiado. Algunas cifras vienen de prensa que cita a SENAMHI e INDECI.",
+    "updatedLabel": "4 dic 2026, 12:30 (hora de Lima)",
+    "note": "Lo más reciente que encontré es de la tarde del 3 de diciembre y de hoy viernes por la mañana. Los balances de INDECI y del Comando FEN son preliminares y usan periodos distintos. No encontré caudales nuevos de los ríos. Algunas cifras vienen de prensa que cita a SENAMHI e INDECI.",
     "headline": [
-      "Sigue el aviso rojo 490 de SENAMHI para Piura y Tumbes, vigente hasta el miércoles 2 de diciembre. Abarca 21 departamentos y las fuentes difieren en cuánta lluvia: entre 5 y 100 mm por día.",
-      "INDECI sigue informando unas 2,000 familias afectadas en Piura y, en Tumbes, 324 personas damnificadas y 625 afectadas. No encontré un balance más nuevo.",
+      "Alerta roja de SENAMHI (aviso 496) del jueves 3 al sábado 5 de diciembre. Hoy viernes 4 se espera lo más fuerte, sobre todo de noche y de madrugada, con más de 100 mm por día en Tumbes y en Morropón, Sullana y Piura.",
+      "INDECI: desde el 1 de octubre, en Piura hay 10,698 personas afectadas, 1,398 damnificadas y 1 fallecida. El Comando FEN cuenta 947 damnificados por la lluvia del 26 de noviembre. Son periodos distintos, no una contradicción.",
       "Un lugar sin reportes no es un lugar seguro: significa sin información."
     ]
   },
   "alerts": [
     {
       "level": "red",
-      "title": "SENAMHI: aviso 490, alerta roja hasta el 2 de diciembre",
-      "body": "Lluvia de moderada a extrema intensidad en Piura y Tumbes del lunes 30 de noviembre al miércoles 2 de diciembre, con descargas eléctricas y ráfagas cercanas a 45 km/h. Las cifras varían según la fuente: la Dirección Zonal 1 de SENAMHI cita de 5 a 70 mm por día, Radio Nacional de 10 a 100, Infobae de 5 a 100 y El Desconcierto, citando al COEN, de 50 a 100 mm en Tumbes y la costa interior de Piura. Un pronóstico aparte, válido de las 13:00 del 30 a las 13:00 del 1 de diciembre, incluye también Lambayeque y Cajamarca. El aviso abarca 21 departamentos de la costa y la sierra. Confirma en senamhi.gob.pe.",
+      "title": "SENAMHI: aviso 496, alerta roja del 3 al 5 de diciembre",
+      "body": "Lluvia de fuerte a extrema intensidad en Tumbes y Piura, con lo más fuerte la noche del viernes 4 y la madrugada. Se prevén tormentas alrededor de las 22:00. SENAMHI da más de 100 mm por día en todo Tumbes y en Morropón, Sullana y Piura. Otro aviso regional de SENAMHI da de 10 a 70 mm por día en la costa norte, y un pronóstico privado (Ambiand) da de 30 a 60 mm el viernes en Piura. En Lambayeque se espera lluvia de moderada a fuerte el viernes. Confirma en senamhi.gob.pe.",
       "src": [
-        "rn30",
-        "erp30",
-        "inf30",
-        "desc30",
-        "gest30"
+        "rpp496",
+        "and496",
+        "lr496",
+        "infpai"
       ]
     },
     {
       "level": "amber",
-      "title": "Qué dejó la última tanda de lluvia",
-      "body": "En las 24 horas hasta las 7:00 del 30 de noviembre, la estación Bocatoma Chipillico (Piura) registró 81.0 mm y Lagartera 34.9 mm. Cabo Inga (Tumbes) registró solo 6.9 mm. Según Infobae, las calles y viviendas de Ignacio Merino seguían anegadas. SENAMHI dijo que los picos de lluvia fuerte llegarían a comienzos del verano si El Niño se vuelve extraordinario.",
+      "title": "Balance de daños: INDECI y Comando FEN",
+      "body": "INDECI, desde el 1 de octubre hasta el 2 de diciembre, en Piura: 10,698 afectados, 1,398 damnificados, 1 fallecida, 2 heridos, 4,639 viviendas afectadas, 662 inhabitables y 22 destruidas. El Comando FEN, hasta las 18:00 del 2 de diciembre y por las lluvias del 26 de noviembre: 947 damnificados, 16 viviendas destruidas y 539 inhabitables. Son cifras preliminares de periodos distintos.",
       "src": [
-        "inf30",
-        "dsn29"
-      ]
-    },
-    {
-      "level": "amber",
-      "title": "INDECI: 686 distritos con riesgo de huaicos y deslizamientos",
-      "body": "Del 30 de noviembre al 2 de diciembre, 331 distritos con riesgo muy alto y 355 con riesgo alto en la costa norte y la sierra. INDECI pide despejar las rutas de evacuación. Piura tiene 25 distritos con riesgo muy alto.",
-      "src": [
-        "lr30",
-        "elc30"
-      ]
-    },
-    {
-      "level": "amber",
-      "title": "INDECI: quebradas en 21 regiones",
-      "body": "Aviso 232 de 2026 por posible activación de quebradas, con provincias en alerta roja en 12 regiones. Vencía a las 13:00 del sábado 28; revisa si fue renovado en gob.pe/indeci.",
-      "src": [
-        "ahora",
-        "indeci21"
+        "elcaf",
+        "inffen",
+        "duno"
       ]
     },
     {
       "level": "blue",
-      "title": "ENFEN: contexto de El Niño Costero",
-      "body": "Alerta de El Niño Costero, con magnitud extraordinaria prevista hasta febrero de 2027 (Comunicado 20 de 2026, del 13 de noviembre).",
+      "title": "ENFEN: El Niño Costero sigue en alerta",
+      "body": "El comunicado 21 de 2026, del 30 de noviembre, mantiene la alerta. Prevé magnitud extraordinaria hasta febrero de 2027, fuerte hasta mayo y activo hasta julio. La OMM, según prensa, ve el pico entre diciembre y enero.",
       "src": [
-        "enfen"
+        "enfen21",
+        "inffen"
       ]
     },
     {
@@ -219,8 +202,8 @@
         },
         {
           "k": "pr",
-          "t": "Un titular de La República del 28 de noviembre dice que la emergencia ya cobró una vida. Otro titular de El Comercio habla de una mujer mayor fallecida en Ignacio Merino. No encontré una confirmación oficial ni el texto de esas notas.",
-          "s": "lr30,elc30",
+          "t": "Un titular de La República del 28 de noviembre dice que la emergencia ya cobró una vida, y otro de El Comercio habla de una mujer mayor fallecida en Ignacio Merino. El conteo de INDECI sí registra 1 fallecida en Piura desde el 1 de octubre, pero no dice dónde ni cuándo, así que no se puede confirmar que sea la misma persona.",
+          "s": "lr30,elc30,elcaf",
           "when": "28 al 30 nov, sin confirmar"
         },
         {
@@ -228,6 +211,24 @@
           "t": "El agua apagó el sistema de drenaje SARE en Ignacio Merino. Faltó combustible en algunos puntos de bombeo y se desplegó una cisterna. También hay inundaciones en el asentamiento El Indio.",
           "s": "gest30",
           "when": "30 nov, 06:40"
+        },
+        {
+          "k": "of",
+          "t": "INDECI, del 1 de octubre al 2 de diciembre: 10,698 afectados, 1,398 damnificados, 1 fallecida y 2 heridos. Provincia de Piura: 4,669 afectados y 1,007 damnificados. Veintiséis de Octubre: 2,406 afectados y 350 damnificados. Castilla: 482 afectados y 9 damnificados.",
+          "s": "elcaf",
+          "when": "hasta 2 dic"
+        },
+        {
+          "k": "of",
+          "t": "Comando FEN, por la lluvia del 26 de noviembre y hasta las 18:00 del 2 de diciembre: 947 damnificados, 16 viviendas destruidas y 539 inhabitables. En esa fecha SENAMHI midió 143 mm en la ciudad de Piura, un récord para noviembre.",
+          "s": "inffen,elcaf",
+          "when": "2 dic, 18:00"
+        },
+        {
+          "k": "of",
+          "t": "Aviso rojo 496: más de 100 mm por día posibles en Morropón, Sullana y Piura el viernes 4, con tormentas alrededor de las 22:00.",
+          "s": "rpp496",
+          "when": "4 dic"
         }
       ],
       "rain": [
@@ -665,6 +666,24 @@
           "t": "El río Tumbes se llevó un tramo de la Panamericana Norte, con cortes de tránsito y rescate de ganaderos atrapados. La fuente no precisa la fecha ni el lugar exacto.",
           "s": "inf30",
           "when": "30 nov"
+        },
+        {
+          "k": "of",
+          "t": "Aviso rojo 496: más de 100 mm por día posibles en todo Tumbes el viernes 4, con lo más fuerte de noche y de madrugada.",
+          "s": "rpp496,and496",
+          "when": "4 dic"
+        },
+        {
+          "k": "pr",
+          "t": "1 de diciembre: se activó una quebrada y casi arrastró a un hombre. Por el desborde del río Tumbes hubo cultivos perdidos. Vecinos dicen que la ayuda llegó tarde.",
+          "s": "pan1d",
+          "when": "1 dic"
+        },
+        {
+          "k": "au",
+          "t": "La ONPE reasigna locales de votación por el riesgo de lluvia y se adelantó el cierre del año escolar en colegios públicos.",
+          "s": "elcele",
+          "when": "4 dic"
         }
       ],
       "rain": [
@@ -845,7 +864,7 @@
         }
       ],
       "rain": [],
-      "gap": "Sin reportes de daños para el 26 al 29 de noviembre. Si estás ahí o tienes familia, mira las quebradas Fernández y Cabo Blanco y consulta a la municipalidad y a INDECI.",
+      "gap": "No encontré reportes de daños en Máncora hasta el 4 de diciembre en las fuentes revisadas. Si estás ahí o tienes familia, mira las quebradas Fernández y Cabo Blanco y consulta a la municipalidad y a INDECI.",
       "osmq": "Máncora, Talara, Piura, Perú"
     },
     {
@@ -906,7 +925,7 @@
       "lat": -6.7714,
       "lon": -79.8409,
       "approx": false,
-      "status": "D",
+      "status": "C",
       "summary": "Sin reportes de este lugar para el 26 al 28 de noviembre en las fuentes revisadas. Eso no significa que esté tranquilo, solo que no hay información. En 2023 el COEN la puso en alerta roja junto a Ferreñafe y Lambayeque, y en 2017 fue la segunda región más golpeada.",
       "reports": [
         {
@@ -914,6 +933,12 @@
           "t": "Marzo de 2023: Chiclayo, Ferreñafe y Lambayeque en alerta roja del COEN por el ciclón Yaku.",
           "s": "inf23",
           "when": "2023"
+        },
+        {
+          "k": "of",
+          "t": "Pronóstico de SENAMHI: lluvia de moderada a fuerte en Lambayeque el viernes 4 de diciembre. No hay reportes de daños.",
+          "s": "rpp496",
+          "when": "4 dic"
         }
       ],
       "rain": [],
@@ -928,7 +953,7 @@
       "lat": -6.7011,
       "lon": -79.9061,
       "approx": false,
-      "status": "D",
+      "status": "C",
       "summary": "Sin reportes de este lugar para el 26 al 28 de noviembre en las fuentes revisadas. Eso no significa que esté tranquilo, solo que no hay información. En 2023 estuvo en alerta roja del COEN, con Chiclayo y Ferreñafe.",
       "reports": [
         {
@@ -936,6 +961,12 @@
           "t": "Marzo de 2023: ciudad de Lambayeque en alerta roja del COEN por el ciclón Yaku.",
           "s": "inf23",
           "when": "2023"
+        },
+        {
+          "k": "of",
+          "t": "Pronóstico de SENAMHI: lluvia de moderada a fuerte en Lambayeque el viernes 4 de diciembre. No hay reportes de daños.",
+          "s": "rpp496",
+          "when": "4 dic"
         }
       ],
       "rain": [],
@@ -950,7 +981,7 @@
       "lat": -6.6389,
       "lon": -79.7878,
       "approx": false,
-      "status": "D",
+      "status": "C",
       "summary": "Sin reportes de este lugar para el 26 al 28 de noviembre en las fuentes revisadas. Eso no significa que esté tranquilo, solo que no hay información. En 2023 estuvo en alerta roja del COEN, con Chiclayo y Lambayeque.",
       "reports": [
         {
@@ -958,6 +989,12 @@
           "t": "Marzo de 2023: Ferreñafe en alerta roja del COEN por el ciclón Yaku.",
           "s": "inf23",
           "when": "2023"
+        },
+        {
+          "k": "of",
+          "t": "Pronóstico de SENAMHI: lluvia de moderada a fuerte en Lambayeque el viernes 4 de diciembre. No hay reportes de daños.",
+          "s": "rpp496",
+          "when": "4 dic"
         }
       ],
       "rain": [],
@@ -994,7 +1031,7 @@
       "lat": -4.1767,
       "lon": -81.1333,
       "approx": false,
-      "status": "D",
+      "status": "C",
       "summary": "Sin reportes de este lugar para el 26 al 28 de noviembre en las fuentes revisadas. Eso no significa que esté tranquilo, solo que no hay información. Vecino de Máncora. En febrero hubo huaicos y bloqueos de la Panamericana en su tramo.",
       "reports": [
         {
@@ -1002,6 +1039,12 @@
           "t": "Febrero de 2026: bloqueos de la Panamericana Norte en el km 134, en Los Órganos, y en los km 1165 y 1167, en Máncora.",
           "s": "corMan",
           "when": "feb 2026"
+        },
+        {
+          "k": "pr",
+          "t": "Una lluvia torrencial cerca del mediodía del 30 de noviembre convirtió calles y avenidas en ríos con fuerte corriente. No hay cifras de daños.",
+          "s": "elb30",
+          "when": "30 nov"
         }
       ],
       "rain": [],
@@ -1482,6 +1525,96 @@
           "s": "gest30"
         }
       ]
+    },
+    {
+      "d": "Martes 1 de diciembre",
+      "e": [
+        {
+          "h": "Día",
+          "reg": "Tumbes",
+          "k": "pr",
+          "t": "Se activó una quebrada y casi arrastró a un hombre. Por el desborde del río Tumbes, parcelas quedaron anegadas y se perdieron cultivos. Vecinos dicen que la ayuda llegó tarde.",
+          "s": "pan1d"
+        }
+      ]
+    },
+    {
+      "d": "Miércoles 2 de diciembre",
+      "e": [
+        {
+          "h": "18:00",
+          "reg": "Piura",
+          "k": "of",
+          "t": "Balance del Comando FEN: 947 damnificados, 16 viviendas destruidas, 539 inhabitables, 5 aulas y 28 establecimientos de salud afectados. Cifras preliminares.",
+          "s": "inffen"
+        },
+        {
+          "h": "20:12",
+          "reg": "Tumbes",
+          "k": "of",
+          "t": "SENAMHI emite el aviso 496 (rojo): más de 100 mm por día en Tumbes y Piura el viernes 4, con tormentas alrededor de las 22:00.",
+          "s": "rpp496"
+        }
+      ]
+    },
+    {
+      "d": "Jueves 3 de diciembre",
+      "e": [
+        {
+          "h": "19:49",
+          "reg": "Piura",
+          "k": "of",
+          "t": "INDECI, desde el 1 de octubre hasta el 2 de diciembre: 10,698 afectados, 1,398 damnificados, 1 fallecida (sin lugar ni fecha) y 2 heridos en Piura.",
+          "s": "elcaf"
+        },
+        {
+          "h": "Tarde",
+          "reg": "Piura",
+          "k": "of",
+          "t": "Gobierno anuncia medidas económicas para familias en pobreza y hogares con daños. La nota no detalla los montos.",
+          "s": "inffen"
+        },
+        {
+          "h": "Tarde",
+          "reg": "Piura",
+          "k": "au",
+          "t": "Defensa gestiona al menos 20 trasvasadoras para Piura y se prepara un decreto de urgencia para que las motobombas pasen al control del Ejército.",
+          "s": "elcaf"
+        }
+      ]
+    },
+    {
+      "d": "Viernes 4 de diciembre",
+      "e": [
+        {
+          "h": "Hoy",
+          "reg": "Tumbes",
+          "k": "of",
+          "t": "Alerta roja vigente. SENAMHI espera lo más fuerte de noche y de madrugada.",
+          "s": "and496"
+        },
+        {
+          "h": "Mañana",
+          "reg": "Tumbes",
+          "k": "of",
+          "t": "SENAMHI explica que trombas marinas vistas frente a Tumbes y Piura responden a mar cálido, humedad y nubes de tormenta asociadas a El Niño.",
+          "s": "inftro"
+        },
+        {
+          "h": "Mañana",
+          "reg": "Tumbes",
+          "k": "au",
+          "t": "La ONPE reasigna locales de votación en Piura y Tumbes por el riesgo de lluvia. En Tumbes se adelantó el cierre del año escolar en colegios públicos.",
+          "s": "elcele"
+        },
+        {
+          "h": "Mañana",
+          "reg": "Piura",
+          "k": "au",
+          "t": "Llega a Piura el B.A.P. Paita con equipos hidrojet, vehículos anfibios y un helicóptero.",
+          "s": "infpai"
+        }
+      ]
     }
   ],
   "reportes": [],
@@ -1700,6 +1833,66 @@
       "n": "Gestión, 30 de noviembre 06:40 (aviso 490)",
       "u": "https://gestion.pe/peru/lluvias-de-moderada-a-extrema-intensidad-continuaran-hasta-el-2-de-diciembre-noticia/",
       "t": "Prensa, cita a SENAMHI"
+    },
+    "rpp496": {
+      "n": "RPP, aviso 496 (2 dic, 20:12)",
+      "u": "https://rpp.pe/peru/actualidad/senamhi-pronostica-lluvias-extremas-en-tumbes-y-piura-este-viernes-4-de-diciembre-noticia-1720993",
+      "t": "Prensa, cita a SENAMHI"
+    },
+    "and496": {
+      "n": "Andina, alerta roja para el viernes 4",
+      "u": "https://andina.pe/agencia/noticia-alerta-roja-tumbes-y-piura-lluvias-fuertes-a-extremas-caerian-nuevamente-este-viernes-1102350.aspx",
+      "t": "Agencia pública, cita a SENAMHI"
+    },
+    "lr496": {
+      "n": "La República, aviso 496 (2 dic)",
+      "u": "https://larepublica.pe/sociedad/2026/12/02/atencion-senamhi-emite-alerta-roja-por-lluvias-de-hasta-extrema-intensidad-en-tumbes-y-piura-156294",
+      "t": "Prensa, cita a SENAMHI"
+    },
+    "elcaf": {
+      "n": "El Comercio, balance INDECI (3 dic, 19:49)",
+      "u": "https://elcomercio.pe/peru/piura/el-comercio-sobrevolo-zonas-mas-golpeadas-por-las-inundaciones-en-piura-mas-de-10000-afectados-noticia/",
+      "t": "Prensa, cita a INDECI"
+    },
+    "inffen": {
+      "n": "Infobae, balance del Comando FEN (3 dic)",
+      "u": "https://www.infobae.com/peru/2026/12/03/fenomeno-el-nino-golpea-piura-casi-1000-damnificados-y-mas-de-500-viviendas-inhabitables-tras-las-inundaciones/",
+      "t": "Prensa, cita al Comando FEN"
+    },
+    "duno": {
+      "n": "Diario UNO, Comando FEN (4 dic)",
+      "u": "https://diariouno.pe/2026/12/04/comando-fen-emergencia-en-piura-deja-mas-de-900-damnificados-y-gobierno-reforzara-medidas-para-mitigar-su-impacto/",
+      "t": "Prensa, cita al Comando FEN"
+    },
+    "infpai": {
+      "n": "Infobae, B.A.P. Paita y aviso regional 224 (4 dic)",
+      "u": "https://www.infobae.com/peru/2026/12/04/piura-refuerza-su-respuesta-ante-el-nino-bap-paita-llega-con-equipos-hidrojet-vehiculos-anfibios-y-helicoptero/",
+      "t": "Prensa, cita a SENAMHI"
+    },
+    "inftro": {
+      "n": "Infobae, trombas marinas frente a Tumbes (4 dic)",
+      "u": "https://www.infobae.com/peru/2026/12/04/fenomeno-el-nino-que-son-las-trombas-marinas-como-se-forman-y-que-riesgos-pueden-representar/",
+      "t": "Prensa, cita a SENAMHI"
+    },
+    "elcele": {
+      "n": "El Comercio, elecciones y lluvias (4 dic)",
+      "u": "https://elcomercio.pe/lima/sucesos/segunda-vuelta-electoral-en-piura-y-tumbes-reasignan-locales-de-votacion-y-sedes-alternas-ante-posibles-lluvias-intensas-noticia/",
+      "t": "Prensa, cita a SENAMHI y ONPE"
+    },
+    "enfen21": {
+      "n": "Canal N, ENFEN comunicado 21 de 2026",
+      "u": "https://canaln.pe/actualidad/enfen-preve-nino-costero-extraordinario-hasta-febrero-2027-n496577",
+      "t": "Prensa, cita a ENFEN"
+    },
+    "pan1d": {
+      "n": "Panamericana TV, Tumbes (1 dic)",
+      "u": "https://panamericana.pe/buenosdiasperu/nacionales/478237-fuertes-lluvias-tumbes-quebrada-activa-casi-arrastra-hombre",
+      "t": "Prensa"
+    },
+    "elb30": {
+      "n": "El Búho, Los Órganos (30 nov)",
+      "u": "https://elbuho.pe/2026/11/senamhi-advierte-que-lluvias-extremas-no-pararan-hasta-el-2-de-diciembre-en-piura-y-tumbes/",
+      "t": "Prensa"
     }
   }
 }
